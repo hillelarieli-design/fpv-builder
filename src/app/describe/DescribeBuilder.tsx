@@ -107,7 +107,7 @@ export function DescribeBuilder() {
           setOpen(null);
           setBuild({ ...result, notes: [...picked, ...result.notes] });
         }
-        window.history.replaceState(null, "", `/describe?q=${encodeURIComponent(trimmed)}`);
+        window.history.replaceState(null, "", `${window.location.pathname}?q=${encodeURIComponent(trimmed)}`);
         // On a phone the answer lands below the examples; bring it up.
         if (window.matchMedia("(max-width: 1023px)").matches) {
           requestAnimationFrame(() => answerRef.current?.scrollIntoView({ block: "start", behavior: "smooth" }));
