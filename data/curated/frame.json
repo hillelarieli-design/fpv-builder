@@ -1,0 +1,223 @@
+[
+  {
+    "id": "frame-mobula7hd",
+    "title": "Happymodel Mobula7 HD Whoop Frame Kit",
+    "brand": "Happymodel",
+    "priceUsd": 12.99,
+    "specs": {
+      "frameSizeClass": "whoop",
+      "mountingPattern": "AIO",
+      "propSizeInch": 1.6,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.7,
+    "orderCount": 2140,
+    "sellerName": "Happymodel Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-meteor75pro",
+    "title": "BetaFPV Meteor75 Pro Whoop Frame",
+    "brand": "BetaFPV",
+    "priceUsd": 9.99,
+    "specs": {
+      "frameSizeClass": "whoop",
+      "mountingPattern": "AIO",
+      "propSizeInch": 1.6,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.8,
+    "orderCount": 3670,
+    "sellerName": "BetaFPV Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-protek25",
+    "title": "iFlight ProTek25 3 Inch Toothpick Frame",
+    "brand": "iFlight",
+    "priceUsd": 16.99,
+    "specs": {
+      "frameSizeClass": "toothpick_3",
+      "mountingPattern": "20x20",
+      "propSizeInch": 3,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.6,
+    "orderCount": 890,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-rooster3",
+    "title": "Armattan Rooster 3 Inch Frame",
+    "brand": "Armattan",
+    "priceUsd": 34.99,
+    "specs": {
+      "frameSizeClass": "toothpick_3",
+      "mountingPattern": "25.5x25.5",
+      "propSizeInch": 3,
+      "durabilityTier": "reinforced"
+    },
+    "rating": 4.9,
+    "orderCount": 210,
+    "sellerName": "Armattan Direct",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-xl5v5",
+    "title": "iFlight XL5 V5 5 Inch Freestyle Frame",
+    "brand": "iFlight",
+    "priceUsd": 32.99,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "mountingPattern": "30.5x30.5",
+      "propSizeInch": 5,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.7,
+    "orderCount": 1520,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-sourceone5",
+    "title": "TBS Source One V5 5 Inch Frame",
+    "brand": "Team BlackSheep",
+    "priceUsd": 24.5,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "mountingPattern": "30.5x30.5",
+      "propSizeInch": 5,
+      "durabilityTier": "reinforced"
+    },
+    "rating": 4.8,
+    "orderCount": 2760,
+    "sellerName": "TBS Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-marmotte",
+    "title": "Armattan Marmotte 5 Inch Frame",
+    "brand": "Armattan",
+    "priceUsd": 54.99,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "mountingPattern": "30.5x30.5",
+      "propSizeInch": 5,
+      "durabilityTier": "reinforced"
+    },
+    "rating": 4.9,
+    "orderCount": 340,
+    "sellerName": "Armattan Direct",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-titan5-20x20",
+    "title": "HGLRC Sector 5 V5 Freestyle Frame (Legacy 20x20)",
+    "brand": "HGLRC",
+    "priceUsd": 27.99,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "mountingPattern": "20x20",
+      "propSizeInch": 5,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.5,
+    "orderCount": 680,
+    "sellerName": "HGLRC Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-chimera7pro",
+    "title": "iFlight Chimera7 Pro 7 Inch Long Range Frame",
+    "brand": "iFlight",
+    "priceUsd": 44.99,
+    "specs": {
+      "frameSizeClass": "long_range_7",
+      "mountingPattern": "30.5x30.5",
+      "propSizeInch": 7,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.6,
+    "orderCount": 410,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-truex7",
+    "title": "TrueRC XL7 V2 Long Range Frame",
+    "brand": "TrueRC",
+    "priceUsd": 59,
+    "specs": {
+      "frameSizeClass": "long_range_7",
+      "mountingPattern": "30.5x30.5",
+      "propSizeInch": 7,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.8,
+    "orderCount": 150,
+    "sellerName": "TrueRC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-cinebee4",
+    "title": "iFlight Cinebee 4K Cinewhoop Frame",
+    "brand": "iFlight",
+    "priceUsd": 21.99,
+    "specs": {
+      "frameSizeClass": "cinewhoop",
+      "mountingPattern": "20x20",
+      "propSizeInch": 3,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.5,
+    "orderCount": 520,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-mobula8",
+    "title": "Happymodel Mobula8 Cinewhoop Frame",
+    "brand": "Happymodel",
+    "priceUsd": 18.99,
+    "specs": {
+      "frameSizeClass": "cinewhoop",
+      "mountingPattern": "AIO",
+      "propSizeInch": 3,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.6,
+    "orderCount": 700,
+    "sellerName": "Happymodel Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "frame-anteater3",
+    "title": "GEPRC Anteater3 Cinewhoop Frame",
+    "brand": "GEPRC",
+    "priceUsd": 25.99,
+    "specs": {
+      "frameSizeClass": "cinewhoop",
+      "mountingPattern": "20x20",
+      "propSizeInch": 3,
+      "durabilityTier": "standard"
+    },
+    "rating": 4.4,
+    "orderCount": 390,
+    "sellerName": "GEPRC Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  }
+]

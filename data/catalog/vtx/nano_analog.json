@@ -1,0 +1,166 @@
+{
+  "category": "vtx",
+  "key": "nano_analog",
+  "requirements": [
+    "Camera size: nano_14mm",
+    "Video: analog"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "SoloGood Rush Tank FPV Transmitter 5.8GHz 48CH",
+      "why": "Best rated of the parts that fit — 4.5★ from 38 ratings. Video: analog · Sized for a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B094C7M6PD",
+        "providerId": "amazon",
+        "title": "SoloGood Rush Tank FPV Transmitter 5.8GHz 48CH Mini PIT/25/200/500/800mW VTX Video Transmitter 20x20mm External-Audio MMCX Elbow Connector with Rush Cherry Antenna 5.8GHz RHCP for FPV Racing Drone …",
+        "imageUrl": "https://m.media-amazon.com/images/I/611+dhIF98S._AC_UL320_.jpg",
+        "price": {
+          "amount": 58.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B094C7M6PD",
+        "rating": 4.5,
+        "ratingsCount": 38,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "SoloGood Rush Tank FPV Transmitter 5.8GHz 48CH Mini PIT/25/200/500/800mW VTX Video Transmitter 20x20mm External-Audio MMCX Elbow Connector with Rush Cherry Antenna 5.8GHz RHCP for FPV Racing Drone …",
+          "mountingPattern": "20x20",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.574Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "HGLRC Zeus350mW VTX 5V M2 M3 16x16",
+      "why": "4.4★ from 215 ratings. Video: analog · Sized for a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B08MQ4ZDVF",
+        "providerId": "amazon",
+        "title": "HGLRC Zeus350mW VTX 5V M2 M3 16x16 20x20 25.5x25.5 5.8GHz VTX Betaflight for FPV Racing Drone Quad (SMA)",
+        "imageUrl": "https://m.media-amazon.com/images/I/61xzgXuEEML._AC_UL320_.jpg",
+        "price": {
+          "amount": 26.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B08MQ4ZDVF",
+        "rating": 4.4,
+        "ratingsCount": 215,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "HGLRC Zeus350mW VTX 5V M2 M3 16x16 20x20 25.5x25.5 5.8GHz VTX Betaflight for FPV Racing Drone Quad (SMA)",
+          "mountingPattern": "unknown",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.574Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "TBS Unify PRO32 DP 3W 5.8GHz Video",
+      "why": "4.6★ from 17 ratings. Video: analog · Sized for a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B0D6LM9TV8",
+        "providerId": "amazon",
+        "title": "TBS Unify PRO32 DP 3W 5.8GHz Video Transmitter for Long Range FPV Pilots",
+        "imageUrl": "https://m.media-amazon.com/images/I/515oeM-udUL._AC_UL320_.jpg",
+        "price": {
+          "amount": 58.8,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0D6LM9TV8",
+        "rating": 4.6,
+        "ratingsCount": 17,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "TBS Unify PRO32 DP 3W 5.8GHz Video Transmitter for Long Range FPV Pilots",
+          "goggleEcosystem": "dji_o3",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.574Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "AKK FX2-ultimate-mini",
+      "why": "4.4★ from 61 ratings. Video: analog · Sized for a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B07DRF3KFD",
+        "providerId": "amazon",
+        "title": "AKK FX2-ultimate-mini(US Version) 5.8GHz 37CH Smart Audio VTX Support OSD Configuring via Betaflight Flight Control Board Long Range FPV Transmitter",
+        "imageUrl": "https://m.media-amazon.com/images/I/61UGaPxcC6L._AC_UL320_.jpg",
+        "price": {
+          "amount": 26.59,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07DRF3KFD",
+        "rating": 4.4,
+        "ratingsCount": 61,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "AKK FX2-ultimate-mini(US Version) 5.8GHz 37CH Smart Audio VTX Support OSD Configuring via Betaflight Flight Control Board Long Range FPV Transmitter",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.574Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "AKK X2-Ultimate 5.8GHz 0.01mW/25mW/200mW/600mW/1000mW Switchable FPV Transmitter",
+      "why": "4.3★ from 192 ratings. Video: analog · Sized for a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B07DPG5H1T",
+        "providerId": "amazon",
+        "title": "AKK X2-Ultimate 5.8GHz 0.01mW/25mW/200mW/600mW/1000mW Switchable FPV Transmitter Compatible with Betaflight OSD FC Configuring Upgraded Long Range Version",
+        "imageUrl": "https://m.media-amazon.com/images/I/61DBjYt3iYL._AC_UL320_.jpg",
+        "price": {
+          "amount": 27.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07DPG5H1T",
+        "rating": 4.3,
+        "ratingsCount": 192,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "AKK X2-Ultimate 5.8GHz 0.01mW/25mW/200mW/600mW/1000mW Switchable FPV Transmitter Compatible with Betaflight OSD FC Configuring Upgraded Long Range Version",
+          "hasFC": true,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.574Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

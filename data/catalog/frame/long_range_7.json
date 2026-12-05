@@ -1,0 +1,77 @@
+{
+  "category": "frame",
+  "key": "long_range_7",
+  "requirements": [
+    "Airframe: 7\" Long Range",
+    "Takes props up to 7\"",
+    "Stack mounting: 30.5x30.5mm",
+    "Camera mount: nano_14mm or micro_19mm or full_28mm"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "Readytosky 295mm HD 7 inch FPV Racing",
+      "why": "Best rated of the parts that fit — 4.6★ from 38 ratings. Airframe: reads as a 7\" Long Range frame",
+      "listing": {
+        "id": "amazon-B083DVQL6K",
+        "providerId": "amazon",
+        "title": "Readytosky 295mm HD 7 inch FPV Racing Drone Frame Kit",
+        "imageUrl": "https://m.media-amazon.com/images/I/71vUC3m35US._AC_UL320_.jpg",
+        "price": {
+          "amount": 37.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B083DVQL6K",
+        "rating": 4.6,
+        "ratingsCount": 38,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Readytosky 295mm HD 7 inch FPV Racing Drone Frame Kit",
+          "frameSizeClass": "long_range_7",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.585Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "295mm FPV Racing Drone Frame 7inch Carbon",
+      "why": "4.4★ from 90 ratings. Airframe: reads as a 7\" Long Range frame",
+      "listing": {
+        "id": "amazon-B086X2JZD6",
+        "providerId": "amazon",
+        "title": "295mm FPV Racing Drone Frame 7inch Carbon Fiber Quadcopter FPV Freestyle Frame with 5mm Arms",
+        "imageUrl": "https://m.media-amazon.com/images/I/71xYMnCQlJL._AC_UL320_.jpg",
+        "price": {
+          "amount": 34.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B086X2JZD6",
+        "rating": 4.4,
+        "ratingsCount": 90,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "295mm FPV Racing Drone Frame 7inch Carbon Fiber Quadcopter FPV Freestyle Frame with 5mm Arms",
+          "frameSizeClass": "long_range_7",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.583Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

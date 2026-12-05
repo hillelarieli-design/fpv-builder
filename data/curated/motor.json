@@ -1,0 +1,262 @@
+[
+  {
+    "id": "motor-0802-22000",
+    "title": "Happymodel EX0802 22000KV Whoop Motor (1S)",
+    "brand": "Happymodel",
+    "priceUsd": 6.99,
+    "specs": {
+      "kv": 22000,
+      "cellCounts": [
+        "1S"
+      ],
+      "frameSizeClass": "whoop",
+      "shaftDiameterMm": 0.8,
+      "statorSize": "0802"
+    },
+    "rating": 4.6,
+    "orderCount": 1900,
+    "sellerName": "Happymodel Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-1102-19000",
+    "title": "BetaFPV 1102 19000KV Whoop Motor (1S)",
+    "brand": "BetaFPV",
+    "priceUsd": 8.5,
+    "specs": {
+      "kv": 19000,
+      "cellCounts": [
+        "1S"
+      ],
+      "frameSizeClass": "whoop",
+      "shaftDiameterMm": 0.8,
+      "statorSize": "1102"
+    },
+    "rating": 4.7,
+    "orderCount": 2500,
+    "sellerName": "BetaFPV Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-1103-11000-2s",
+    "title": "BetaFPV 1103 11000KV Motor (2S)",
+    "brand": "BetaFPV",
+    "priceUsd": 9.99,
+    "specs": {
+      "kv": 11000,
+      "cellCounts": [
+        "2S"
+      ],
+      "frameSizeClass": "whoop",
+      "shaftDiameterMm": 1,
+      "statorSize": "1103"
+    },
+    "rating": 4.6,
+    "orderCount": 1300,
+    "sellerName": "BetaFPV Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-1404-3800-2s",
+    "title": "iFlight XING 1404 3800KV Toothpick Motor (2S)",
+    "brand": "iFlight",
+    "priceUsd": 12.99,
+    "specs": {
+      "kv": 3800,
+      "cellCounts": [
+        "2S"
+      ],
+      "frameSizeClass": "toothpick_3",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "1404"
+    },
+    "rating": 4.7,
+    "orderCount": 980,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-1404-3300-4s",
+    "title": "iFlight XING 1404 3300KV Toothpick Motor (4S)",
+    "brand": "iFlight",
+    "priceUsd": 13.99,
+    "specs": {
+      "kv": 3300,
+      "cellCounts": [
+        "4S"
+      ],
+      "frameSizeClass": "toothpick_3",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "1404"
+    },
+    "rating": 4.6,
+    "orderCount": 610,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-2207-2450-4s",
+    "title": "T-Motor F60 Pro IV 2207 2450KV Freestyle Motor (4S)",
+    "brand": "T-Motor",
+    "priceUsd": 19.9,
+    "specs": {
+      "kv": 2450,
+      "cellCounts": [
+        "4S"
+      ],
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "2207"
+    },
+    "rating": 4.8,
+    "orderCount": 3200,
+    "sellerName": "T-Motor Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-2207-1900-4s",
+    "title": "iFlight XING2 2207 1900KV Freestyle Motor (4S)",
+    "brand": "iFlight",
+    "priceUsd": 17.99,
+    "specs": {
+      "kv": 1900,
+      "cellCounts": [
+        "4S"
+      ],
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "2207"
+    },
+    "rating": 4.7,
+    "orderCount": 2100,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-2207-1750-6s",
+    "title": "T-Motor F60 Pro V 2207 1750KV Freestyle Motor (6S)",
+    "brand": "T-Motor",
+    "priceUsd": 21.9,
+    "specs": {
+      "kv": 1750,
+      "cellCounts": [
+        "6S"
+      ],
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "2207"
+    },
+    "rating": 4.8,
+    "orderCount": 2800,
+    "sellerName": "T-Motor Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-2306-1600-6s",
+    "title": "HGLRC Sector 2306.5 1600KV Freestyle Motor (6S)",
+    "brand": "HGLRC",
+    "priceUsd": 18.5,
+    "specs": {
+      "kv": 1600,
+      "cellCounts": [
+        "6S"
+      ],
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "2306.5"
+    },
+    "rating": 4.5,
+    "orderCount": 940,
+    "sellerName": "HGLRC Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-2812-1300-6s-7in",
+    "title": "iFlight XING2 2812 1300KV Long Range Motor (6S, 7\")",
+    "brand": "iFlight",
+    "priceUsd": 26.99,
+    "specs": {
+      "kv": 1300,
+      "cellCounts": [
+        "6S"
+      ],
+      "frameSizeClass": "long_range_7",
+      "shaftDiameterMm": 2,
+      "statorSize": "2812"
+    },
+    "rating": 4.6,
+    "orderCount": 470,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-2807-1500-6s-7in",
+    "title": "T-Motor F80 2807 1500KV Long Range Motor (6S, 7\")",
+    "brand": "T-Motor",
+    "priceUsd": 29.9,
+    "specs": {
+      "kv": 1500,
+      "cellCounts": [
+        "6S"
+      ],
+      "frameSizeClass": "long_range_7",
+      "shaftDiameterMm": 2,
+      "statorSize": "2807"
+    },
+    "rating": 4.7,
+    "orderCount": 320,
+    "sellerName": "T-Motor Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-1404-4600-2s-cine",
+    "title": "iFlight XING 1404 4600KV Cinewhoop Motor (2S)",
+    "brand": "iFlight",
+    "priceUsd": 12.5,
+    "specs": {
+      "kv": 4600,
+      "cellCounts": [
+        "2S"
+      ],
+      "frameSizeClass": "cinewhoop",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "1404"
+    },
+    "rating": 4.5,
+    "orderCount": 560,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "motor-2207-2000-4s-cine",
+    "title": "GEPRC SPEEDX2 2207 2000KV Cinewhoop Motor (4S)",
+    "brand": "GEPRC",
+    "priceUsd": 16.99,
+    "specs": {
+      "kv": 2000,
+      "cellCounts": [
+        "4S"
+      ],
+      "frameSizeClass": "cinewhoop",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "2207"
+    },
+    "rating": 4.5,
+    "orderCount": 410,
+    "sellerName": "GEPRC Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  }
+]

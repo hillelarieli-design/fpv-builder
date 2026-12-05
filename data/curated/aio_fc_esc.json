@@ -1,0 +1,239 @@
+[
+  {
+    "id": "aio-crazybeef4-12a",
+    "title": "Happymodel Crazybee F4 PRO V4.0 AIO (12A, 1S)",
+    "brand": "Happymodel",
+    "priceUsd": 22.99,
+    "specs": {
+      "mountingPattern": "AIO",
+      "cellCounts": [
+        "1S"
+      ],
+      "currentRatingA": 12,
+      "buildComplexity": "beginner"
+    },
+    "rating": 4.6,
+    "orderCount": 1600,
+    "sellerName": "Happymodel Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-f405-15a-1s",
+    "title": "BetaFPV F4 1S AIO Board (15A)",
+    "brand": "BetaFPV",
+    "priceUsd": 26.99,
+    "specs": {
+      "mountingPattern": "AIO",
+      "cellCounts": [
+        "1S"
+      ],
+      "currentRatingA": 15,
+      "buildComplexity": "beginner"
+    },
+    "rating": 4.7,
+    "orderCount": 2100,
+    "sellerName": "BetaFPV Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-f722-35a-2s4s-20x20",
+    "title": "iFlight SucceX-E F722 AIO 35A (20x20, 2S-4S)",
+    "brand": "iFlight",
+    "priceUsd": 45.99,
+    "specs": {
+      "mountingPattern": "20x20",
+      "cellCounts": [
+        "2S",
+        "4S"
+      ],
+      "currentRatingA": 35,
+      "buildComplexity": "standard"
+    },
+    "rating": 4.7,
+    "orderCount": 1240,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-f405-45a-2s4s-25x25",
+    "title": "HGLRC Zeus F722 AIO 45A (25.5x25.5, 2S-4S)",
+    "brand": "HGLRC",
+    "priceUsd": 52.99,
+    "specs": {
+      "mountingPattern": "25.5x25.5",
+      "cellCounts": [
+        "2S",
+        "4S"
+      ],
+      "currentRatingA": 45,
+      "buildComplexity": "standard"
+    },
+    "rating": 4.6,
+    "orderCount": 780,
+    "sellerName": "HGLRC Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-f722-55a-4s6s-30x30",
+    "title": "iFlight BLITZ Mini F722 AIO 55A (30.5x30.5, 4S-6S)",
+    "brand": "iFlight",
+    "priceUsd": 79.99,
+    "specs": {
+      "mountingPattern": "30.5x30.5",
+      "cellCounts": [
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 55,
+      "buildComplexity": "standard"
+    },
+    "rating": 4.8,
+    "orderCount": 1900,
+    "sellerName": "iFlight RC Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-zeusf805-60a-30x30",
+    "title": "HGLRC Zeus F805 AIO 60A (30.5x30.5, 4S-6S)",
+    "brand": "HGLRC",
+    "priceUsd": 89,
+    "specs": {
+      "mountingPattern": "30.5x30.5",
+      "cellCounts": [
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 60,
+      "buildComplexity": "standard"
+    },
+    "rating": 4.7,
+    "orderCount": 1100,
+    "sellerName": "HGLRC Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-tmotorf7-65a-30x30",
+    "title": "T-Motor F7 AIO 65A (30.5x30.5, 6S)",
+    "brand": "T-Motor",
+    "priceUsd": 94.9,
+    "specs": {
+      "mountingPattern": "30.5x30.5",
+      "cellCounts": [
+        "6S"
+      ],
+      "currentRatingA": 65,
+      "buildComplexity": "standard"
+    },
+    "rating": 4.8,
+    "orderCount": 640,
+    "sellerName": "T-Motor Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-geprctak32-45a-30x30",
+    "title": "GEPRC TAKER F411 AIO 45A (30.5x30.5, 4S-6S)",
+    "brand": "GEPRC",
+    "priceUsd": 64.99,
+    "specs": {
+      "mountingPattern": "30.5x30.5",
+      "cellCounts": [
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 45,
+      "buildComplexity": "standard"
+    },
+    "rating": 4.5,
+    "orderCount": 510,
+    "sellerName": "GEPRC Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-speedybee-f405-45a-20x20",
+    "title": "SpeedyBee F405 V4 AIO 45A (20x20, 2S-6S)",
+    "brand": "SpeedyBee",
+    "priceUsd": 58.99,
+    "specs": {
+      "mountingPattern": "20x20",
+      "cellCounts": [
+        "2S",
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 45,
+      "buildComplexity": "beginner"
+    },
+    "rating": 4.9,
+    "orderCount": 4200,
+    "sellerName": "SpeedyBee Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-speedybee-f405-55a-30x30",
+    "title": "SpeedyBee F405 V4 AIO 55A (30.5x30.5, 4S-6S)",
+    "brand": "SpeedyBee",
+    "priceUsd": 69.99,
+    "specs": {
+      "mountingPattern": "30.5x30.5",
+      "cellCounts": [
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 55,
+      "buildComplexity": "beginner"
+    },
+    "rating": 4.9,
+    "orderCount": 3100,
+    "sellerName": "SpeedyBee Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-flywoo-goku-60a-30x30-7in",
+    "title": "Flywoo GOKU F745 AIO 60A (30.5x30.5, 6S, Long Range)",
+    "brand": "Flywoo",
+    "priceUsd": 82.99,
+    "specs": {
+      "mountingPattern": "30.5x30.5",
+      "cellCounts": [
+        "6S"
+      ],
+      "currentRatingA": 60,
+      "buildComplexity": "standard"
+    },
+    "rating": 4.6,
+    "orderCount": 380,
+    "sellerName": "Flywoo Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "aio-diatone-mamba-25a-20x20-cine",
+    "title": "Diatone Mamba F411 AIO 25A (20x20, 2S-4S, Cinewhoop)",
+    "brand": "Diatone",
+    "priceUsd": 38.5,
+    "specs": {
+      "mountingPattern": "20x20",
+      "cellCounts": [
+        "2S",
+        "4S"
+      ],
+      "currentRatingA": 25,
+      "buildComplexity": "standard"
+    },
+    "rating": 4.5,
+    "orderCount": 690,
+    "sellerName": "Diatone Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  }
+]

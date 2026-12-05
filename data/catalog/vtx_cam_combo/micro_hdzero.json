@@ -1,0 +1,45 @@
+{
+  "category": "vtx_cam_combo",
+  "key": "micro_hdzero",
+  "requirements": [
+    "Camera size: nano_14mm or micro_19mm",
+    "Video: HDZERO digital",
+    "Air unit bay: micro-class"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "HDZero Whoop Lite VTX + HDZero Nano Lite Camera",
+      "why": "On the curated parts list for a 3\" Toothpick 4S build. 5★ from 2 ratings.",
+      "listing": {
+        "id": "amazon-B0CCNH34GZ",
+        "providerId": "amazon",
+        "title": "HDZero Freestyle VTX with Antenna",
+        "imageUrl": "https://m.media-amazon.com/images/I/41pHYPI-VRL._AC_UL320_.jpg",
+        "price": {
+          "amount": 114.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0CCNH34GZ",
+        "rating": 5,
+        "ratingsCount": 2,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "HDZero Freestyle VTX with Antenna",
+          "goggleEcosystem": "hdzero",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.792Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:45.820Z",
+  "model": "curated parts list",
+  "source": "curated"
+}

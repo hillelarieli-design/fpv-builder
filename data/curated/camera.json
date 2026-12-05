@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cam-runcam-nano3",
+    "title": "RunCam Nano 3 Whoop FPV Camera",
+    "brand": "RunCam",
+    "priceUsd": 16.99,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false,
+      "frameSizeClass": "whoop",
+      "cameraFormFactor": "nano_14mm"
+    },
+    "rating": 4.6,
+    "orderCount": 2600,
+    "sellerName": "RunCam Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "cam-caddx-ratel2",
+    "title": "Caddx Ratel 2 Analog FPV Camera",
+    "brand": "Caddx",
+    "priceUsd": 24.99,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false,
+      "cameraFormFactor": "micro_19mm"
+    },
+    "rating": 4.7,
+    "orderCount": 1900,
+    "sellerName": "Caddx Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "cam-foxeer-razer",
+    "title": "Foxeer Razer Mini Analog FPV Camera",
+    "brand": "Foxeer",
+    "priceUsd": 21.99,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false,
+      "cameraFormFactor": "micro_19mm"
+    },
+    "rating": 4.5,
+    "orderCount": 1100,
+    "sellerName": "Foxeer Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "cam-runcam-race4",
+    "title": "RunCam Race 4 Analog FPV Camera",
+    "brand": "RunCam",
+    "priceUsd": 27.99,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false,
+      "cameraFormFactor": "micro_19mm"
+    },
+    "rating": 4.6,
+    "orderCount": 870,
+    "sellerName": "RunCam Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  }
+]

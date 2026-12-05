@@ -1,0 +1,107 @@
+{
+  "category": "vtx_cam_combo",
+  "key": "full_dji",
+  "requirements": [
+    "Camera size: nano_14mm or micro_19mm or full_28mm",
+    "Video: DJI digital",
+    "Air unit bay: full-class"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "DJI O4 Air Unit Pro Digital Video Transmission System",
+      "why": "On the curated parts list for a 7\" Long Range 6S build. 4.6★ from 335 ratings.",
+      "listing": {
+        "id": "amazon-B07FTGVX27",
+        "providerId": "amazon",
+        "title": "DJI O4 Air Unit Pro for FPV Drone, Digital Transmission System, 15ms Low Latency, 15km Max Range, 4K/120fps Video Recording, 1080p/100fps Live View, 155° FOV, 1/1.3-inch CMOS Sensor",
+        "imageUrl": "https://m.media-amazon.com/images/I/51P-HOGjzUL._AC_UL320_.jpg",
+        "price": {
+          "amount": 239,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07FTGVX27",
+        "rating": 4.6,
+        "ratingsCount": 335,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "DJI O4 Air Unit Pro for FPV Drone, Digital Transmission System, 15ms Low Latency, 15km Max Range, 4K/120fps Video Recording, 1080p/100fps Live View, 155° FOV, 1/1.3-inch CMOS Sensor",
+          "protocol": "dji_native",
+          "goggleEcosystem": "dji_o4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.792Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "DJI FPV Air Unit",
+      "why": "4.6★ from 154 ratings. Video: DJI digital · Bay: full-class",
+      "listing": {
+        "id": "amazon-B07RFGJ87Z",
+        "providerId": "amazon",
+        "title": "DJI FPV Air Unit",
+        "imageUrl": "https://m.media-amazon.com/images/I/419GOitw6OL._AC_UY218_.jpg",
+        "price": {
+          "amount": 249,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07RFGJ87Z",
+        "rating": 4.6,
+        "ratingsCount": 154,
+        "seller": {
+          "name": "DJI",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "DJI FPV Air Unit",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.584Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "Original O4 Wide Air Unit",
+      "why": "5★ from 1 ratings. Video: DJI digital · Bay: full-class",
+      "listing": {
+        "id": "amazon-B0H9QCQXQ9",
+        "providerId": "amazon",
+        "title": "Original O4 Wide Air Unit, Low Latency 4K Digital FPV System for Drone",
+        "imageUrl": "https://m.media-amazon.com/images/I/51K2gQOEHTL._AC_UL320_.jpg",
+        "price": {
+          "amount": 179.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0H9QCQXQ9",
+        "rating": 5,
+        "ratingsCount": 1,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Original O4 Wide Air Unit, Low Latency 4K Digital FPV System for Drone",
+          "goggleEcosystem": "dji_o4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.584Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:45.820Z",
+  "model": "curated parts list + saved listings",
+  "source": "cache"
+}

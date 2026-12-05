@@ -1,0 +1,5 @@
+[
+  { "id": "esc-tekko32-45a-20x20", "title": "T-Motor F45A 4-in-1 ESC (20x20, 2S-6S)", "brand": "T-Motor", "priceUsd": 39.9, "specs": { "mountingPattern": "20x20", "cellCounts": ["2S", "4S", "6S"], "currentRatingA": 45 }, "rating": 4.8, "orderCount": 1300, "sellerName": "T-Motor Official Store", "sellerVerified": true, "inStock": true },
+  { "id": "esc-iflight-60a-30x30", "title": "iFlight BLITZ 60A 4-in-1 ESC (30.5x30.5, 4S-6S)", "brand": "iFlight", "priceUsd": 49.99, "specs": { "mountingPattern": "30.5x30.5", "cellCounts": ["4S", "6S"], "currentRatingA": 60 }, "rating": 4.7, "orderCount": 900, "sellerName": "iFlight RC Store", "sellerVerified": true, "inStock": true },
+  { "id": "esc-hglrc-35a-25x25", "title": "HGLRC 35A 4-in-1 ESC (25.5x25.5, 2S-4S)", "brand": "HGLRC", "priceUsd": 32.99, "specs": { "mountingPattern": "25.5x25.5", "cellCounts": ["2S", "4S"], "currentRatingA": 35 }, "rating": 4.5, "orderCount": 340, "sellerName": "HGLRC Official Store", "sellerVerified": true, "inStock": true }
+]

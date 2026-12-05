@@ -1,0 +1,113 @@
+{
+  "category": "battery",
+  "key": "toothpick_3_4S",
+  "requirements": [
+    "Airframe: 3\" Toothpick",
+    "Battery: 4S",
+    "Pack: 4S, sized for a 3\" Toothpick"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "OVONIC 130C 4S 850mah Lipo Battery 14.8V",
+      "why": "Best rated of the parts that fit — 4.6★ from 23 ratings. Pack: 4S, matching the build · Capacity: 850mAh, carryable by a 3\" Toothpick",
+      "listing": {
+        "id": "amazon-B0C3L5HXXS",
+        "providerId": "amazon",
+        "title": "OVONIC 130C 4S 850mah Lipo Battery 14.8V Pack with XT60 Plug for FPV Racing",
+        "imageUrl": "https://m.media-amazon.com/images/I/710BAbuiO1L._AC_UL320_.jpg",
+        "price": {
+          "amount": 62.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0C3L5HXXS",
+        "rating": 4.6,
+        "ratingsCount": 23,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "OVONIC 130C 4S 850mah Lipo Battery 14.8V Pack with XT60 Plug for FPV Racing",
+          "cellCounts": [
+            "4S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.582Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "TATTU R-Line 550mAh 4S Lipo Battery Pack",
+      "why": "4.5★ from 44 ratings. Pack: 4S, matching the build · Capacity: 550mAh, carryable by a 3\" Toothpick",
+      "listing": {
+        "id": "amazon-B097BTHJWM",
+        "providerId": "amazon",
+        "title": "TATTU R-Line 550mAh 4S Lipo Battery Pack 14.8V 95C with XT30 Plug for FPV Racing Quadcopter from Size 100 to 180",
+        "imageUrl": "https://m.media-amazon.com/images/I/61dpx2jbASL._AC_UL320_.jpg",
+        "price": {
+          "amount": 21.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B097BTHJWM",
+        "rating": 4.5,
+        "ratingsCount": 44,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "TATTU R-Line 550mAh 4S Lipo Battery Pack 14.8V 95C with XT30 Plug for FPV Racing Quadcopter from Size 100 to 180",
+          "cellCounts": [
+            "4S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.582Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "Zeee Premium Series 4S Lipo Battery 850mAh",
+      "why": "4.1★ from 92 ratings. Pack: 4S, matching the build · Capacity: 850mAh, carryable by a 3\" Toothpick",
+      "listing": {
+        "id": "amazon-B08GLRVHZR",
+        "providerId": "amazon",
+        "title": "Zeee Premium Series 4S Lipo Battery 850mAh 14.8V 100C FPV Batteries with XT60 Plug for Racing Drone Quadcopter Helicopter Airplane RC Boat RC Car RC Models(2 Pack)",
+        "imageUrl": "https://m.media-amazon.com/images/I/51CFOF8MvsL._AC_UL320_.jpg",
+        "price": {
+          "amount": 33.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B08GLRVHZR",
+        "rating": 4.1,
+        "ratingsCount": 92,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Zeee Premium Series 4S Lipo Battery 850mAh 14.8V 100C FPV Batteries with XT60 Plug for Racing Drone Quadcopter Helicopter Airplane RC Boat RC Car RC Models(2 Pack)",
+          "cellCounts": [
+            "4S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.583Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

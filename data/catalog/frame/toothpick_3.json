@@ -1,0 +1,109 @@
+{
+  "category": "frame",
+  "key": "toothpick_3",
+  "requirements": [
+    "Airframe: 3\" Toothpick",
+    "Takes props up to 3\"",
+    "Stack mounting: 16x16 or 20x20 or 25.5x25.5mm",
+    "Camera mount: nano_14mm or micro_19mm"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "Volador VX3 O4 Pro Squashed-X 3\" Carbon",
+      "why": "Best rated of the parts that fit — 5★ from 13 ratings. Airframe: reads as a 3\" Toothpick frame",
+      "listing": {
+        "id": "amazon-B0F3KPS6D3",
+        "providerId": "amazon",
+        "title": "Volador VX3 O4 Pro Squashed-X 3\" Carbon FPV Drone Quad Frame Kit",
+        "imageUrl": "https://m.media-amazon.com/images/I/51L-mkzvLuL._AC_UL320_.jpg",
+        "price": {
+          "amount": 39.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0F3KPS6D3",
+        "rating": 5,
+        "ratingsCount": 13,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Volador VX3 O4 Pro Squashed-X 3\" Carbon FPV Drone Quad Frame Kit",
+          "frameSizeClass": "toothpick_3",
+          "goggleEcosystem": "dji_o4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.595Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "Readytosky150mm FPV Racing Drone Frame 3inch Carbon",
+      "why": "4.4★ from 74 ratings. Airframe: reads as a 3\" Toothpick frame",
+      "listing": {
+        "id": "amazon-B09K3XFR9H",
+        "providerId": "amazon",
+        "title": "Readytosky150mm FPV Racing Drone Frame 3inch Carbon Fiber Quadcopter Frame | With 4mm Thickness Arms",
+        "imageUrl": "https://m.media-amazon.com/images/I/71N5UhSz8IL._AC_UL320_.jpg",
+        "price": {
+          "amount": 29.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B09K3XFR9H",
+        "rating": 4.4,
+        "ratingsCount": 74,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Readytosky150mm FPV Racing Drone Frame 3inch Carbon Fiber Quadcopter Frame | With 4mm Thickness Arms",
+          "frameSizeClass": "toothpick_3",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.572Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "SpeedyFPV Roma F4 3 Inch 150mm Carbon",
+      "why": "5★ from 3 ratings. Airframe: reads as a 3\" Toothpick frame",
+      "listing": {
+        "id": "amazon-B0FDZ3VCRR",
+        "providerId": "amazon",
+        "title": "SpeedyFPV Roma F4 3 Inch 150mm Carbon Fiber FPV Drone Frame Kit",
+        "imageUrl": "https://m.media-amazon.com/images/I/51P1Wzq8SdL._AC_UL320_.jpg",
+        "price": {
+          "amount": 24.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FDZ3VCRR",
+        "rating": 5,
+        "ratingsCount": 3,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "SpeedyFPV Roma F4 3 Inch 150mm Carbon Fiber FPV Drone Frame Kit",
+          "frameSizeClass": "toothpick_3",
+          "hasFC": true,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.582Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

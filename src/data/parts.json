@@ -1,0 +1,442 @@
+[
+  {
+    "id": "frame-tbs-source-one-v5",
+    "name": "TBS Source One V5 5-Inch FPV Frame Kit",
+    "category": "Frame",
+    "price": 44.99,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "mountingPattern": "30.5x30.5",
+      "propSizeInch": 5,
+      "durabilityTier": "reinforced"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=TBS%20Source%20One%20V5",
+    "url": "https://www.aliexpress.com/item/1005001884237035.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005005554828682.html",
+      "https://www.aliexpress.com/item/3256808919925427.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "frame-iflight-xl5-v5-chassis",
+    "name": "iFlight XL5 V5 240mm 5-Inch Frame Kit",
+    "category": "Frame",
+    "price": 79.99,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "mountingPattern": "30.5x30.5",
+      "propSizeInch": 5,
+      "durabilityTier": "standard"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=iFlight%20XL5%20V5",
+    "url": "https://www.aliexpress.com/item/4001258657229.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005004278274040.html",
+      "https://www.aliexpress.com/item/1005002526749605.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "frame-iflight-xl5-v51-truex",
+    "name": "iFlight XL5 V5.1 True X 5-Inch Freestyle Frame",
+    "category": "Frame",
+    "price": 56.09,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "mountingPattern": "30.5x30.5",
+      "propSizeInch": 5,
+      "durabilityTier": "standard"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=iFlight%20XL5%20V5.1",
+    "url": "https://www.aliexpress.com/item/4001287265149.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005004221671940.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "fc-iflight-succexe-mini-f405",
+    "name": "iFlight SucceX-E Mini F405 Flight Controller",
+    "category": "FC",
+    "price": 56.3,
+    "specs": {
+      "mountingPattern": "20x20",
+      "cellCounts": [
+        "2S",
+        "4S",
+        "6S"
+      ]
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=SucceX-E%20F405",
+    "url": "https://www.aliexpress.com/item/1005003111443445.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005004961623058.html",
+      "https://www.aliexpress.com/item/4000974607856.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "fc-iflight-succexe-mini-f722",
+    "name": "iFlight SucceX-E Mini F722 Flight Controller",
+    "category": "FC",
+    "price": 59.99,
+    "specs": {
+      "mountingPattern": "20x20",
+      "cellCounts": [
+        "2S",
+        "4S",
+        "6S"
+      ]
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=SucceX-E%20F722",
+    "url": "https://www.aliexpress.com/item/1005001821835142.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005003234027152.html",
+      "https://www.aliexpress.com/item/1005001818149446.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "fc-iflight-succexe-mini-f7-35a-stack",
+    "name": "iFlight SucceX-E Mini F7 35A 2-6S Flight Stack",
+    "category": "FC",
+    "price": 41.99,
+    "specs": {
+      "mountingPattern": "20x20",
+      "cellCounts": [
+        "2S",
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 35
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=SucceX-E%20Stack",
+    "url": "https://www.aliexpress.com/item/1005001818164700.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005001818141449.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "esc-tmotor-f45a-v2",
+    "name": "T-Motor F45A V2.0 45A 4-in-1 ESC",
+    "category": "ESC",
+    "price": 69.99,
+    "specs": {
+      "mountingPattern": "30.5x30.5",
+      "cellCounts": [
+        "2S",
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 45
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=T-Motor%20F45A",
+    "url": "https://www.aliexpress.com/item/4000069217733.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/32953234986.html",
+      "https://www.aliexpress.com/item/1005001388118135.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "esc-iflight-blitz-mini-e55",
+    "name": "iFlight BLITZ Mini E55 55A 4-in-1 ESC",
+    "category": "ESC",
+    "price": 69.59,
+    "specs": {
+      "mountingPattern": "20x20",
+      "cellCounts": [
+        "2S",
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 55
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=BLITZ%20E55",
+    "url": "https://www.aliexpress.com/item/1005004400813205.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005005961390551.html",
+      "https://www.aliexpress.com/item/1005010354188182.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "esc-iflight-blitz-mini-e55s",
+    "name": "iFlight BLITZ Mini E55S 4-in-1 ESC",
+    "category": "ESC",
+    "price": 60.34,
+    "specs": {
+      "mountingPattern": "20x20",
+      "cellCounts": [
+        "2S",
+        "4S",
+        "6S"
+      ],
+      "currentRatingA": 55
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=BLITZ%20E55S",
+    "url": "https://www.aliexpress.com/item/1005003528105763.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005003651676056.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "vtx-tbs-unify-pro32-nano-500mw",
+    "name": "TBS Unify Pro32 Nano 5G8 500mW+ VTX",
+    "category": "VTX",
+    "price": 36.9,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=Unify%20Pro32%20Nano",
+    "url": "https://www.aliexpress.com/item/4000131066053.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005007447913994.html",
+      "https://www.aliexpress.com/item/1005004985507899.html"
+    ],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "vtx-tbs-unify-pro32-nano-pitmode",
+    "name": "TBS Unify Pro32 Nano PITMODE VTX",
+    "category": "VTX",
+    "price": 41.99,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=Unify%20Pro32%20PIT",
+    "url": "https://www.aliexpress.com/item/4000365777660.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005009552188854.html"
+    ],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "vtx-dji-o4-air-unit",
+    "name": "DJI O4 Air Unit Digital VTX",
+    "category": "VTX",
+    "price": 179,
+    "specs": {
+      "goggleEcosystem": "dji_o4",
+      "hasIntegratedCamera": true
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=DJI%20O4%20Air%20Unit",
+    "url": "https://www.aliexpress.com/item/1005005072799223.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005008361175012.html",
+      "https://www.aliexpress.com/item/1005008778013386.html"
+    ],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "camera-runcam-nano3",
+    "name": "RunCam Nano 3 800TVL FPV Camera",
+    "category": "Camera",
+    "price": 14.99,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false,
+      "cameraFormFactor": "nano_14mm"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=RunCam%20Nano3",
+    "url": "https://www.aliexpress.com/item/1005001483295486.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005004447154271.html"
+    ],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "camera-caddx-ratel2",
+    "name": "Caddx Ratel 2 1200TVL Starlight FPV Camera",
+    "category": "Camera",
+    "price": 28.61,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false,
+      "cameraFormFactor": "micro_19mm"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=Caddx%20Ratel%202",
+    "url": "https://www.aliexpress.com/item/1005001870471385.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005003335887693.html",
+      "https://www.aliexpress.com/item/1005005364806400.html"
+    ],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "camera-runcam-nano3-wide",
+    "name": "RunCam Nano 3 800TVL FPV Camera (Wide FOV)",
+    "category": "Camera",
+    "price": 16.66,
+    "specs": {
+      "goggleEcosystem": "analog",
+      "hasIntegratedCamera": false,
+      "cameraFormFactor": "nano_14mm"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=RunCam%20Nano3%20Wide",
+    "url": "https://www.aliexpress.com/item/4001061642645.html",
+    "backupUrls": [],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "motor-tmotor-f60-pro-iv-1750kv",
+    "name": "T-Motor F60 Pro IV 2207 1750KV Motor",
+    "category": "Motors",
+    "price": 21.9,
+    "specs": {
+      "kv": 1750,
+      "cellCounts": [
+        "6S"
+      ],
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "2207"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=F60%20Pro%20IV",
+    "url": "https://www.aliexpress.com/item/1005004248219211.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005005139328027.html",
+      "https://www.aliexpress.com/item/1005007996017175.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "motor-iflight-xing2-2207-titanium",
+    "name": "iFlight XING2 2207 Titanium-Shaft Motor",
+    "category": "Motors",
+    "price": 18.99,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "2207"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=XING2%202207",
+    "url": "https://www.aliexpress.com/item/1005012028923362.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005003498051000.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "motor-iflight-xing-e-pro-2207",
+    "name": "iFlight XING-E Pro 2207 Motor",
+    "category": "Motors",
+    "price": 15.11,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "statorSize": "2207"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=XING-E%20Pro",
+    "url": "https://www.aliexpress.com/item/4001120241266.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/4001304707978.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "rx-betafpv-elrs-nano",
+    "name": "BetaFPV ELRS Nano Receiver 2.4GHz",
+    "category": "Receiver",
+    "price": 25.99,
+    "specs": {
+      "protocol": "elrs_2_4"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=ELRS%20Nano%20RX",
+    "url": "https://www.aliexpress.com/item/1005003031497369.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005006644710454.html",
+      "https://www.aliexpress.com/item/1005004883737044.html"
+    ],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "rx-tbs-crossfire-nano",
+    "name": "TBS Crossfire Nano Receiver",
+    "category": "Receiver",
+    "price": 29.9,
+    "specs": {
+      "protocol": "crossfire"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=Crossfire%20Nano",
+    "url": "https://www.aliexpress.com/item/4000130629435.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005003197604476.html",
+      "https://www.aliexpress.com/item/4001241485660.html"
+    ],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "rx-betafpv-elrs-nano-v2",
+    "name": "BetaFPV ELRS Nano Receiver (v2)",
+    "category": "Receiver",
+    "price": 18.92,
+    "specs": {
+      "protocol": "elrs_2_4"
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=ELRS%20Nano%20v2",
+    "url": "https://www.aliexpress.com/item/1005003158621489.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005003099010436.html"
+    ],
+    "sizeClass": "universal"
+  },
+  {
+    "id": "props-hqprop-5043",
+    "name": "HQProp DP5X4.3X3 5-Inch 3-Blade Propellers (2 Pairs)",
+    "category": "Props",
+    "price": 8.99,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "propSizeInch": 5,
+      "diameterInch": 5
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=HQProp%205043",
+    "url": "https://www.aliexpress.com/item/4000865956662.html",
+    "backupUrls": [],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "props-gemfan-5136-freestyle4s",
+    "name": "Gemfan Freestyle 4S 5136 5-Inch Propellers",
+    "category": "Props",
+    "price": 4.95,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "propSizeInch": 5,
+      "diameterInch": 5
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=Gemfan%205136",
+    "url": "https://www.aliexpress.com/item/1005002651375111.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005004219009383.html",
+      "https://www.aliexpress.com/item/1005008844846061.html"
+    ],
+    "sizeClass": "5inch"
+  },
+  {
+    "id": "props-gemfan-5136-freestyle4",
+    "name": "Gemfan Freestyle 4 5136 5-Inch Propellers",
+    "category": "Props",
+    "price": 12.76,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "propSizeInch": 5,
+      "diameterInch": 5
+    },
+    "imageUrl": "https://placehold.co/300x300/1e293b/e2e8f0?text=Gemfan%205136%20v2",
+    "url": "https://www.aliexpress.com/item/1005002794776561.html",
+    "backupUrls": [
+      "https://www.aliexpress.com/item/1005006115655617.html"
+    ],
+    "sizeClass": "5inch"
+  }
+]

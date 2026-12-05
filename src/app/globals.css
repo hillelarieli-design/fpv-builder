@@ -1,0 +1,302 @@
+@import "tailwindcss";
+
+/*
+ * Field-guide theme, ported from the Side Qwest project: sage trail-map paper, forest ink, and
+ * one hot trail-marker orange ("flag") used for whatever needs the eye first — the current
+ * step, the running total, the way forward. The recommended pick is the one thing marked in
+ * gold. Topo green, water blue and contour brown are the map's secondary inks for tags and
+ * status.
+ *
+ * Light only, by choice: the sage paper IS the look, so the page does not follow the OS into
+ * a dark theme. Raw values live on :root; @theme inline exposes them as Tailwind utilities
+ * (bg-paper, text-flag, border-gold …).
+ */
+:root {
+  --paper: #edf0e7;
+  --card: #f8f9f4;
+  --card-2: #e3e8dc;
+  --ink: #17201b;
+  --ink-2: #46534b;
+  --muted: #6f7b73;
+  --line: #ccd3c5;
+  --flag: #e4571a;
+  --flag-ink: #ffffff;
+  --flag-soft: #fbe3d6;
+  --topo: #35704f;
+  --water: #2a6797;
+  --contour: #9c7244;
+  --locked: #9aa39c;
+  --good: #2f7a4a;
+  /* The recommended pick: a medal-gold edge, a pale gold strip, and a deep gold for its text
+     (the bright edge colour is too light to read as small type on the pale strip). */
+  --gold: #c9971c;
+  --gold-soft: #f8edcb;
+  --gold-ink: #7d5a06;
+  --shadow: 0 1px 0 rgba(23, 32, 27, 0.06), 0 8px 24px -12px rgba(23, 32, 27, 0.25);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-card-2: var(--card-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-flag: var(--flag);
+  --color-flag-ink: var(--flag-ink);
+  --color-flag-soft: var(--flag-soft);
+  --color-topo: var(--topo);
+  --color-water: var(--water);
+  --color-contour: var(--contour);
+  --color-locked: var(--locked);
+  --color-good: var(--good);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-ink: var(--gold-ink);
+
+  /* Three voices: condensed poster display, plain body, and mono for every number and label. */
+  --font-display: var(--font-big-shoulders), "Arial Narrow", "Roboto Condensed", Impact, sans-serif;
+  --font-body: var(--font-public-sans), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --spacing-s1: 5px;
+  --spacing-s2: 10px;
+  --spacing-s3: 15px;
+  --spacing-s4: 20px;
+  --spacing-s6: 30px;
+  --spacing-s8: 40px;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-card: var(--shadow);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--paper);
+}
+
+body {
+  color: var(--ink);
+  font: 15px/1.5 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* In Tailwind's `base` layer (not bare/unlayered): an unlayered rule beats every declaration in
+   every layer regardless of specificity, so this reset was silently overriding every button's
+   intended text color — .btn-go's white-on-flag text and, worse, .chip[aria-pressed="true"]'s
+   paper-on-ink text, rendering as invisible ink-on-ink. Layering it lets @layer components win,
+   as the cascade order (base < components) intends. */
+@layer base {
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Interactive states are themed, never browser defaults. */
+:focus-visible {
+  outline: 2px solid var(--flag);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@layer components {
+  /* Condensed uppercase poster type — every heading, big number and step name. */
+  .display {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+
+  /* The small mono label that sits above things: "STEP 7 / 12", "YOUR BUILD". */
+  .eyebrow {
+    font: 600 11px/1 var(--font-mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* The brand mark: a trail flag, a square split on the diagonal. */
+  .brand-mark {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    flex: none;
+    border: 1.5px solid var(--ink);
+    background: linear-gradient(135deg, var(--card) 50%, var(--flag) 50%);
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 9px 16px;
+    border: 1.5px solid var(--ink);
+    border-radius: 8px;
+    background: var(--card);
+    font-weight: 600;
+  }
+  .btn:hover {
+    background: var(--card-2);
+  }
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  /* The one filled button on screen — always the way forward. */
+  .btn-go {
+    background: var(--flag);
+    border-color: var(--flag);
+    color: var(--flag-ink);
+  }
+  .btn-go:hover {
+    background: var(--flag);
+    filter: brightness(1.06);
+  }
+  .btn-ghost {
+    border-color: var(--line);
+  }
+
+  /* Pill toggle; pressed flips to solid ink. */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1.5px solid var(--line);
+    border-radius: 999px;
+    background: var(--paper);
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    user-select: none;
+  }
+  .chip[aria-pressed="true"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+  }
+
+  /* Mono uppercase spec label, optionally with a coloured dot. */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 4px;
+    padding: 3px 7px;
+    background: var(--card-2);
+    color: var(--ink-2);
+    font: 600 11px var(--font-mono);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .tag-flag {
+    background: var(--flag-soft);
+    color: var(--flag);
+  }
+  .tag .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  /* A selectable option tile — questionnaire answers, video branch, etc. */
+  .option {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: left;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--card);
+    padding: 14px;
+    transition:
+      border-color 0.15s,
+      transform 0.15s;
+  }
+  .option:hover {
+    border-color: var(--ink);
+    transform: translateY(-1px);
+  }
+  .option[aria-pressed="true"] {
+    border-color: var(--flag);
+    box-shadow: inset 3px 0 0 var(--flag);
+  }
+
+  /* Hazard-striped progress fill, the XP bar. */
+  .bar {
+    position: relative;
+    height: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: var(--card-2);
+  }
+  .bar > i {
+    display: block;
+    height: 100%;
+    background: repeating-linear-gradient(
+      135deg,
+      var(--flag) 0 8px,
+      color-mix(in srgb, var(--flag) 80%, var(--card)) 8px 16px
+    );
+    transition: width 0.6s ease;
+  }
+
+  /* Locked / out-of-reach: dashed edge over a faint diagonal hatch. */
+  .hatch {
+    border-style: dashed;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent 0 10px,
+      color-mix(in srgb, var(--line) 35%, transparent) 10px 11px
+    );
+  }
+
+  /* A note that is information, not an error: dashed contour-brown edge. */
+  .banner {
+    border: 1px dashed var(--contour);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--ink-2);
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

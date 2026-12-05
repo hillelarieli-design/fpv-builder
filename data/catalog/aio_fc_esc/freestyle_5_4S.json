@@ -1,0 +1,176 @@
+{
+  "category": "aio_fc_esc",
+  "key": "freestyle_5_4S",
+  "requirements": [
+    "Airframe: 5\" Freestyle",
+    "Battery: 4S",
+    "Stack mounting: 20x20 or 30.5x30.5mm",
+    "ESC current: at least 35A continuous",
+    "Must support 4S"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "SoloGood F722 Flight Controller + 60A 4-in-1 ESC 30x30 Stack",
+      "why": "On the curated parts list for a 5\" Freestyle 4S build. 4.1★ from 29 ratings.",
+      "listing": {
+        "id": "amazon-B0CPY31H6S",
+        "providerId": "amazon",
+        "title": "SoloGood F722 Flight Controller 30.5x30.5MM FC Stack with 4in1 60A ESC BLS8 Integrating 5V/10V Dual BEC for FPV RC Racing Drone Freestyle Quadcopt",
+        "imageUrl": "https://m.media-amazon.com/images/I/51RtujgSGZL._AC_UL320_.jpg",
+        "price": {
+          "amount": 83.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0CPY31H6S",
+        "rating": 4.1,
+        "ratingsCount": 29,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "SoloGood F722 Flight Controller 30.5x30.5MM FC Stack with 4in1 60A ESC BLS8 Integrating 5V/10V Dual BEC for FPV RC Racing Drone Freestyle Quadcopt",
+          "mountingPattern": "30.5x30.5",
+          "currentRatingA": 60,
+          "goggleEcosystem": "dji_o3",
+          "hasFC": true,
+          "hasESC": true
+        },
+        "fetchedAt": "2026-09-26T14:13:45.785Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "MicoAir H743 Flight Controller Stack with 4in1",
+      "why": "Best rated of the parts that fit — 5★ from 2 ratings. ESC: 50A, sized for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B0DDXVT78C",
+        "providerId": "amazon",
+        "title": "MicoAir H743 Flight Controller Stack with 4in1 50A Bluejay 48K ESC FC&ESC Support Ardupilot/Betaflight/INAV/PX4 for O3 Air Unit FPV",
+        "imageUrl": "https://m.media-amazon.com/images/I/81NGrvgQR1L._AC_UL320_.jpg",
+        "price": {
+          "amount": 98.9,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0DDXVT78C",
+        "rating": 5,
+        "ratingsCount": 2,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "MicoAir H743 Flight Controller Stack with 4in1 50A Bluejay 48K ESC FC&ESC Support Ardupilot/Betaflight/INAV/PX4 for O3 Air Unit FPV",
+          "currentRatingA": 50,
+          "goggleEcosystem": "dji_o3",
+          "hasFC": true,
+          "hasESC": true
+        },
+        "fetchedAt": "2026-09-26T14:13:38.569Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "GEPRC TAKER F722 45A 32Bit AIO",
+      "why": "5★ from 2 ratings. ESC: 45A, sized for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B0FHGNT5CR",
+        "providerId": "amazon",
+        "title": "GEPRC TAKER F722 45A 32Bit AIO",
+        "imageUrl": "https://m.media-amazon.com/images/I/71TXtpPnsSL._AC_UL320_.jpg",
+        "price": {
+          "amount": 109.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FHGNT5CR",
+        "rating": 5,
+        "ratingsCount": 2,
+        "seller": {
+          "name": "GEPRC",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "GEPRC TAKER F722 45A 32Bit AIO",
+          "currentRatingA": 45,
+          "hasFC": true,
+          "hasESC": true
+        },
+        "fetchedAt": "2026-09-26T14:13:38.590Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "F405 Mini Stack",
+      "why": "4.2★ from 36 ratings. Mounting: 20x20, fits a 5\" Freestyle · ESC: 35A, sized for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B0D1Y813WK",
+        "providerId": "amazon",
+        "title": "F405 Mini Stack, 20x20, 35A ESC, Bluetooth, APP Control | Built-in Bluetooth, 4-in-1 BLHeli_S ESC, Compatible with DJI Air Unit, FPV Drone Builds",
+        "imageUrl": "https://m.media-amazon.com/images/I/71kG7rPHeML._AC_UL320_.jpg",
+        "price": {
+          "amount": 119.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0D1Y813WK",
+        "rating": 4.2,
+        "ratingsCount": 36,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "F405 Mini Stack, 20x20, 35A ESC, Bluetooth, APP Control | Built-in Bluetooth, 4-in-1 BLHeli_S ESC, Compatible with DJI Air Unit, FPV Drone Builds",
+          "mountingPattern": "20x20",
+          "currentRatingA": 35,
+          "hasFC": true,
+          "hasESC": true
+        },
+        "fetchedAt": "2026-09-26T14:13:38.569Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "F722 Stack F7 Flight Controller BLS-60A 4in1",
+      "why": "5★ from 1 ratings. ESC: 60A, sized for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B0FFSLGQYP",
+        "providerId": "amazon",
+        "title": "F722 Stack F7 Flight Controller BLS-60A 4in1 ESC Dual BEC for RC FPV 7inch-10inch Freestyle Drones Parts",
+        "imageUrl": "https://m.media-amazon.com/images/I/51nq-Tb17hL._AC_UL320_.jpg",
+        "price": {
+          "amount": 70.62,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FFSLGQYP",
+        "rating": 5,
+        "ratingsCount": 1,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "F722 Stack F7 Flight Controller BLS-60A 4in1 ESC Dual BEC for RC FPV 7inch-10inch Freestyle Drones Parts",
+          "currentRatingA": 60,
+          "frameSizeClass": "long_range_7",
+          "hasFC": true,
+          "hasESC": true
+        },
+        "fetchedAt": "2026-09-26T14:13:38.582Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:45.820Z",
+  "model": "curated parts list + saved listings",
+  "source": "cache"
+}

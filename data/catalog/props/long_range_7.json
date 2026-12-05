@@ -1,0 +1,107 @@
+{
+  "category": "props",
+  "key": "long_range_7",
+  "requirements": [
+    "Airframe: 7\" Long Range",
+    "Propeller size: up to 7\" — tri-blade",
+    "Motor shaft / prop bore: 1.5mm or 2mm"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "Gemfan 7040 3-Blade Propellers",
+      "why": "On the curated parts list for a 7\" Long Range 6S build. 4.8★ from 182 ratings.",
+      "listing": {
+        "id": "amazon-B07THSL9HN",
+        "providerId": "amazon",
+        "title": "8pcs 3-Blade Props high-Speed Propellers, 7inch 180mm CW CCW for Racing Frame FPV Drone 2206-1500kv Motors,GEMFAN 7040（Yellow and Red）",
+        "imageUrl": "https://m.media-amazon.com/images/I/514CwC2LB4S._AC_UL320_.jpg",
+        "price": {
+          "amount": 21.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07THSL9HN",
+        "rating": 4.8,
+        "ratingsCount": 182,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "8pcs 3-Blade Props high-Speed Propellers, 7inch 180mm CW CCW for Racing Frame FPV Drone 2206-1500kv Motors,GEMFAN 7040（Yellow and Red）",
+          "kv": 1500,
+          "frameSizeClass": "long_range_7",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.789Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "Gemfan Freestyle 6032 6inch 3-Blade Propeller Compatible",
+      "why": "5★ from 10 ratings. Propeller size: 6\" — fits a 7\" Long Range (max 7\")",
+      "listing": {
+        "id": "amazon-B0B7B71Z3M",
+        "providerId": "amazon",
+        "title": "Gemfan Freestyle 6032 6inch 3-Blade Propeller Compatible 2407-2506KV Brushless Motor for FPV Freestyle Drone 8pcs 4CW 4CCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/51zjmPne6GL._AC_UL320_.jpg",
+        "price": {
+          "amount": 11.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0B7B71Z3M",
+        "rating": 5,
+        "ratingsCount": 10,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Gemfan Freestyle 6032 6inch 3-Blade Propeller Compatible 2407-2506KV Brushless Motor for FPV Freestyle Drone 8pcs 4CW 4CCW",
+          "kv": 2506,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.572Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "Gemfan CL 7037 3-Blade Propeller Reinforced PC",
+      "why": "5★ from 1 ratings. Propeller size: 7\" — fits a 7\" Long Range (max 7\")",
+      "listing": {
+        "id": "amazon-B09YPYFW3G",
+        "providerId": "amazon",
+        "title": "Gemfan CL 7037 3-Blade Propeller Reinforced PC for Cinelifter & Freestyle FPV Quadcopter Drone 8pcs 4CW 4CCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/51csOO9mmSL._AC_UL320_.jpg",
+        "price": {
+          "amount": 17.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B09YPYFW3G",
+        "rating": 5,
+        "ratingsCount": 1,
+        "seller": {
+          "name": "Gemfan",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Gemfan CL 7037 3-Blade Propeller Reinforced PC for Cinelifter & Freestyle FPV Quadcopter Drone 8pcs 4CW 4CCW",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.592Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:45.820Z",
+  "model": "curated parts list + saved listings",
+  "source": "cache"
+}

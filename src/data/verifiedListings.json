@@ -1,0 +1,1820 @@
+{
+  "B0F3KTBWZ1": {
+    "id": "amazon-B0F3KTBWZ1",
+    "providerId": "amazon",
+    "title": "Volador VD5 O4 Pro Deadcat 5\" FPV Drone Freestyle Frame Carbon 6mm Arm",
+    "imageUrl": "https://m.media-amazon.com/images/I/512kRT7nYUL._AC_UL320_.jpg",
+    "price": {
+      "amount": 76.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0F3KTBWZ1",
+    "rating": 4.6,
+    "ratingsCount": 8,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Volador VD5 O4 Pro Deadcat 5\" FPV Drone Freestyle Frame Carbon 6mm Arm",
+      "frameSizeClass": "freestyle_5",
+      "goggleEcosystem": "dji_o4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.270Z"
+  },
+  "B0F3KXLCKF": {
+    "id": "amazon-B0F3KXLCKF",
+    "providerId": "amazon",
+    "title": "Volador VX5 V2 O4 Pro True-X 5\" FPV Racing Drone Frame Carbon 6mm Arm",
+    "imageUrl": "https://m.media-amazon.com/images/I/51YMNkGmw4L._AC_UL320_.jpg",
+    "price": {
+      "amount": 75.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0F3KXLCKF",
+    "rating": 4.5,
+    "ratingsCount": 2,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Volador VX5 V2 O4 Pro True-X 5\" FPV Racing Drone Frame Carbon 6mm Arm",
+      "frameSizeClass": "freestyle_5",
+      "goggleEcosystem": "dji_o4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.271Z"
+  },
+  "B0F3KPS6D3": {
+    "id": "amazon-B0F3KPS6D3",
+    "providerId": "amazon",
+    "title": "Volador VX3 O4 Pro Squashed-X 3\" Carbon FPV Drone Quad Frame Kit",
+    "imageUrl": "https://m.media-amazon.com/images/I/51L-mkzvLuL._AC_UL320_.jpg",
+    "price": {
+      "amount": 39.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0F3KPS6D3",
+    "rating": 5,
+    "ratingsCount": 13,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Volador VX3 O4 Pro Squashed-X 3\" Carbon FPV Drone Quad Frame Kit",
+      "frameSizeClass": "toothpick_3",
+      "goggleEcosystem": "dji_o4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.302Z"
+  },
+  "B0DBG8KZMZ": {
+    "id": "amazon-B0DBG8KZMZ",
+    "providerId": "amazon",
+    "title": "HGLRC 2inch Cinewhoop FPV Drone Frame for FPV Cinewhoop Racing Drone Quadcopters (Black)",
+    "imageUrl": "https://m.media-amazon.com/images/I/51j1LrEhvBL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 24.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0DBG8KZMZ",
+    "rating": 3.8,
+    "ratingsCount": 15,
+    "seller": {
+      "name": "HGLRC",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "HGLRC 2inch Cinewhoop FPV Drone Frame for FPV Cinewhoop Racing Drone Quadcopters (Black)",
+      "frameSizeClass": "cinewhoop",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0G6KW59K4": {
+    "id": "amazon-B0G6KW59K4",
+    "providerId": "amazon",
+    "title": "BETAFPV Pavo20 Pro II Whoop Frame with HD Bracket Buzzer& GPS for O4 Wide",
+    "imageUrl": "https://m.media-amazon.com/images/I/61nr799EqTL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 17.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0G6KW59K4",
+    "rating": 4.9,
+    "ratingsCount": 16,
+    "seller": {
+      "name": "BETAFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV Pavo20 Pro II Whoop Frame with HD Bracket Buzzer& GPS for O4 Wide",
+      "frameSizeClass": "whoop",
+      "goggleEcosystem": "dji_o4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B0H94KFY17": {
+    "id": "amazon-B0H94KFY17",
+    "providerId": "amazon",
+    "title": "BETAFPV 2pcs Meteor65 Pro II Brushless Whoop Frame Kit 70mm Wheelbase",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hYZaxrg7L._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 12.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0H94KFY17",
+    "rating": 5,
+    "ratingsCount": 1,
+    "seller": {
+      "name": "BETAFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV 2pcs Meteor65 Pro II Brushless Whoop Frame Kit 70mm Wheelbase",
+      "frameSizeClass": "whoop",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B0FS12G8LT": {
+    "id": "amazon-B0FS12G8LT",
+    "providerId": "amazon",
+    "title": "4pcs iFlight XING-E Pro 2207 1800KV Brushless Motor 6S for FPV Racing Drone Quadcopter",
+    "imageUrl": "https://m.media-amazon.com/images/I/71V5841t96L._AC_UL320_.jpg",
+    "price": {
+      "amount": 70.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0FS12G8LT",
+    "rating": 4.9,
+    "ratingsCount": 14,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "4pcs iFlight XING-E Pro 2207 1800KV Brushless Motor 6S for FPV Racing Drone Quadcopter",
+      "cellCounts": [
+        "6S"
+      ],
+      "kv": 1800,
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.273Z"
+  },
+  "B0FXLZJF17": {
+    "id": "amazon-B0FXLZJF17",
+    "providerId": "amazon",
+    "title": "iFlight 4pcs XING2 2207 FPV Brushless Motor 1855KV 6S for FPV Racing Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/71AFPIJcXpL._AC_UL320_.jpg",
+    "price": {
+      "amount": 96.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0FXLZJF17",
+    "rating": 5,
+    "ratingsCount": 7,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "iFlight 4pcs XING2 2207 FPV Brushless Motor 1855KV 6S for FPV Racing Drone",
+      "cellCounts": [
+        "6S"
+      ],
+      "kv": 1855,
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.273Z"
+  },
+  "B0G4VFNTRS": {
+    "id": "amazon-B0G4VFNTRS",
+    "providerId": "amazon",
+    "title": "iFlight 4pcs XING-E Pro 2207 2750KV Brushless Motor 4S for FPV Racing Drone Quadcopter",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rsdRE7B9L._AC_UL320_.jpg",
+    "price": {
+      "amount": 70.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0G4VFNTRS",
+    "rating": 5,
+    "ratingsCount": 3,
+    "seller": {
+      "name": "iFlight",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "iFlight 4pcs XING-E Pro 2207 2750KV Brushless Motor 4S for FPV Racing Drone Quadcopter",
+      "cellCounts": [
+        "4S"
+      ],
+      "kv": 2750,
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.289Z"
+  },
+  "B0FXM465C1": {
+    "id": "amazon-B0FXM465C1",
+    "providerId": "amazon",
+    "title": "iFlight 4pcs XING2 2207 FPV Brushless Motor 2755KV 4S for FPV Racing Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/617263cL1pL._AC_UL320_.jpg",
+    "price": {
+      "amount": 94.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0FXM465C1",
+    "rating": 5,
+    "ratingsCount": 3,
+    "seller": {
+      "name": "iFlight",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "iFlight 4pcs XING2 2207 FPV Brushless Motor 2755KV 4S for FPV Racing Drone",
+      "cellCounts": [
+        "4S"
+      ],
+      "kv": 2755,
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.291Z"
+  },
+  "B0FRS4F7G9": {
+    "id": "amazon-B0FRS4F7G9",
+    "providerId": "amazon",
+    "title": "iFlight 4pcs XING2 1404 FPV Brushless Motor 3800KV 3S 4S 1.5mm Shaft for FPV Toothpick Racing Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/41Fu-oj7ZBL._SX342_SY445_QL70_ML2_.jpg",
+    "price": {
+      "amount": 72.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0FRS4F7G9",
+    "rating": 4,
+    "ratingsCount": 6,
+    "seller": {
+      "name": "iFlight",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "iFlight 4pcs XING2 1404 FPV Brushless Motor 3800KV 3S 4S 1.5mm Shaft for FPV Toothpick Racing Drone",
+      "cellCounts": [
+        "3S"
+      ],
+      "kv": 3800,
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0DRG52RP3": {
+    "id": "amazon-B0DRG52RP3",
+    "providerId": "amazon",
+    "title": "iFlight 4pcs XING2 1404 FPV Brushless Motor 4600KV 3S 4S for FPV Toothpick Racing Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/41gXaUDW7tL._SX342_SY445_QL70_ML2_.jpg",
+    "price": {
+      "amount": 72.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0DRG52RP3",
+    "rating": 4.3,
+    "ratingsCount": 13,
+    "seller": {
+      "name": "iFlight",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "iFlight 4pcs XING2 1404 FPV Brushless Motor 4600KV 3S 4S for FPV Toothpick Racing Drone",
+      "cellCounts": [
+        "3S"
+      ],
+      "kv": 4600,
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0GYF9B17Y": {
+    "id": "amazon-B0GYF9B17Y",
+    "providerId": "amazon",
+    "title": "BETAFPV 4pcs 0802 22000KV Brushless Motor for 65/75mm 1S Whoop Quadcopter",
+    "imageUrl": "https://m.media-amazon.com/images/I/61mRM1jke5L._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 45.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0GYF9B17Y",
+    "rating": 5,
+    "ratingsCount": 1,
+    "seller": {
+      "name": "BETAFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV 4pcs 0802 22000KV Brushless Motor for 65/75mm 1S Whoop Quadcopter",
+      "cellCounts": [
+        "1S"
+      ],
+      "kv": 22000,
+      "frameSizeClass": "whoop",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B0GYF4666J": {
+    "id": "amazon-B0GYF4666J",
+    "providerId": "amazon",
+    "title": "BETAFPV 4pcs 0802 25000KV Brushless Motor for 65/75mm 1S FPV Racing Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/61i3KiLtJ2L._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 45.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0GYF4666J",
+    "rating": 4.3,
+    "ratingsCount": 3,
+    "seller": {
+      "name": "BETAFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV 4pcs 0802 25000KV Brushless Motor for 65/75mm 1S FPV Racing Drone",
+      "cellCounts": [
+        "1S"
+      ],
+      "kv": 25000,
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B0GYF9PNL8": {
+    "id": "amazon-B0GYF9PNL8",
+    "providerId": "amazon",
+    "title": "BETAFPV 4pcs 0802 28000KV Brushless Motor for 65/75mm 1S FPV Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/614phIttydL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 51.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0GYF9PNL8",
+    "rating": 5,
+    "ratingsCount": 4,
+    "seller": {
+      "name": "BETAFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV 4pcs 0802 28000KV Brushless Motor for 65/75mm 1S FPV Drone",
+      "cellCounts": [
+        "1S"
+      ],
+      "kv": 28000,
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B0BX9ZKD8M": {
+    "id": "amazon-B0BX9ZKD8M",
+    "providerId": "amazon",
+    "title": "16pcs HQProp Ethix S5 5x4x3 Smooth FPV Tri-Blade Props RC Drone Quad 5mm Shaft",
+    "imageUrl": "https://m.media-amazon.com/images/I/51+qb87xROL._AC_UL320_.jpg",
+    "price": {
+      "amount": 17.98,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0BX9ZKD8M",
+    "rating": 4.9,
+    "ratingsCount": 52,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "16pcs HQProp Ethix S5 5x4x3 Smooth FPV Tri-Blade Props RC Drone Quad 5mm Shaft",
+      "mountingPattern": "unknown",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.246Z"
+  },
+  "B0DHZKT55M": {
+    "id": "amazon-B0DHZKT55M",
+    "providerId": "amazon",
+    "title": "16pcs Fpv Drone Props Propeller: Gemfan 51466 V2 Hurricane MCK Tri-Blade 5 Inch Props for 4S 6S FPV Freestyle Racing, 8xCW 8xCCW",
+    "imageUrl": "https://m.media-amazon.com/images/I/71TkMGtP7sL._AC_UL320_.jpg",
+    "price": {
+      "amount": 17.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0DHZKT55M",
+    "rating": 4.4,
+    "ratingsCount": 21,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "16pcs Fpv Drone Props Propeller: Gemfan 51466 V2 Hurricane MCK Tri-Blade 5 Inch Props for 4S 6S FPV Freestyle Racing, 8xCW 8xCCW",
+      "cellCounts": [
+        "4S"
+      ],
+      "frameSizeClass": "freestyle_5",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.244Z"
+  },
+  "B0D3PL7RVB": {
+    "id": "amazon-B0D3PL7RVB",
+    "providerId": "amazon",
+    "title": "16pcs Fpv Drone Props Propeller: Gemfan Hurricane 51499 Tri-Blade 5 Inch Props for 4S 6S FPV Freestyle Racing, 8xCW 8xCCW",
+    "imageUrl": "https://m.media-amazon.com/images/I/715xHrup88L._AC_UL320_.jpg",
+    "price": {
+      "amount": 19.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0D3PL7RVB",
+    "rating": 4.9,
+    "ratingsCount": 24,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "16pcs Fpv Drone Props Propeller: Gemfan Hurricane 51499 Tri-Blade 5 Inch Props for 4S 6S FPV Freestyle Racing, 8xCW 8xCCW",
+      "cellCounts": [
+        "4S"
+      ],
+      "frameSizeClass": "freestyle_5",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.245Z"
+  },
+  "B0BX6ZPF4C": {
+    "id": "amazon-B0BX6ZPF4C",
+    "providerId": "amazon",
+    "title": "HQProp T3X2X3 3\" FPV Tri-Blade Props 1.5mm for Lightweight RC Drones",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Q54Zkd8cL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 15.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0BX6ZPF4C",
+    "rating": 5,
+    "ratingsCount": 11,
+    "seller": {
+      "name": "HQProp",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "HQProp T3X2X3 3\" FPV Tri-Blade Props 1.5mm for Lightweight RC Drones",
+      "mountingPattern": "unknown",
+      "frameSizeClass": "toothpick_3",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0DZPBVDD8": {
+    "id": "amazon-B0DZPBVDD8",
+    "providerId": "amazon",
+    "title": "16pcs GEMFAN 3016 3-Blade 3inch Propeller Props 1.5mm Hole for 1108-1308 Brushless Motors, FPV Racing Drone, Toothpick Quadcopters",
+    "imageUrl": "https://m.media-amazon.com/images/I/514rjUT2IBL._AC_UL320_.jpg",
+    "price": {
+      "amount": 12.98,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0DZPBVDD8",
+    "rating": 4.7,
+    "ratingsCount": 19,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "16pcs GEMFAN 3016 3-Blade 3inch Propeller Props 1.5mm Hole for 1108-1308 Brushless Motors, FPV Racing Drone, Toothpick Quadcopters",
+      "frameSizeClass": "toothpick_3",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.296Z"
+  },
+  "B0DPB4WM4T": {
+    "id": "amazon-B0DPB4WM4T",
+    "providerId": "amazon",
+    "title": "Gemfan 2015 2-Blades Props 2in Whoop Drone Propellers",
+    "imageUrl": "https://m.media-amazon.com/images/I/51fhh9O9UOL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 9.98,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0DPB4WM4T",
+    "rating": 4.6,
+    "ratingsCount": 21,
+    "seller": {
+      "name": "Gemfan",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Gemfan 2015 2-Blades Props 2in Whoop Drone Propellers",
+      "frameSizeClass": "whoop",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0DR6816RV": {
+    "id": "amazon-B0DR6816RV",
+    "providerId": "amazon",
+    "title": "8Pairs Gemfan D51 2020 Propeller 51mm 4-Blade Props with 1.5mm Hole for RC FPV Racing Freestyle Cinewhoop Tinywhoop Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Db-O1y3ML._AC_UL320_.jpg",
+    "price": {
+      "amount": 11.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0DR6816RV",
+    "rating": 4.9,
+    "ratingsCount": 17,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "8Pairs Gemfan D51 2020 Propeller 51mm 4-Blade Props with 1.5mm Hole for RC FPV Racing Freestyle Cinewhoop Tinywhoop Drone",
+      "frameSizeClass": "cinewhoop",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.292Z"
+  },
+  "B0HDD2HF9L": {
+    "id": "amazon-B0HDD2HF9L",
+    "providerId": "amazon",
+    "title": "BETAFPV 12pcs Gemfan D2.2 3-B Propeller with 1.5mm Shaft Transparent Gray",
+    "imageUrl": "https://m.media-amazon.com/images/I/511zUrJqIGL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 11.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0HDD2HF9L",
+    "rating": 5,
+    "ratingsCount": 1,
+    "seller": {
+      "name": "BETAFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV 12pcs Gemfan D2.2 3-B Propeller with 1.5mm Shaft Transparent Gray",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B094VKN1MG": {
+    "id": "amazon-B094VKN1MG",
+    "providerId": "amazon",
+    "title": "Gemfan Hurricane Cinelifter 7035 7X3.5X3 3-Blade Reinforced PC Propeller for FPV Long Range 7inch Cinelifter Drones",
+    "imageUrl": "https://m.media-amazon.com/images/I/41S63Ai6WrS._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 12.98,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B094VKN1MG",
+    "rating": 4.1,
+    "ratingsCount": 7,
+    "seller": {
+      "name": "Gemfan",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Gemfan Hurricane Cinelifter 7035 7X3.5X3 3-Blade Reinforced PC Propeller for FPV Long Range 7inch Cinelifter Drones",
+      "mountingPattern": "unknown",
+      "frameSizeClass": "long_range_7",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B0B993CLYJ": {
+    "id": "amazon-B0B993CLYJ",
+    "providerId": "amazon",
+    "title": "Gemfan Cinelifter 7035 7x3.5x3 3-Blade 7\" Propeller (Set of 4) - 5mm - Black",
+    "imageUrl": "https://m.media-amazon.com/images/I/31eJzNN2zHL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 5.49,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0B993CLYJ",
+    "seller": {
+      "name": "Gemfan",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Gemfan Cinelifter 7035 7x3.5x3 3-Blade 7\" Propeller (Set of 4) - 5mm - Black",
+      "mountingPattern": "unknown",
+      "frameSizeClass": "long_range_7",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B0H96T1BNK": {
+    "id": "amazon-B0H96T1BNK",
+    "providerId": "amazon",
+    "title": "BETAFPV 12pcs Gemfan 1409 3-Blade Propellers 1.0mm Shaft Transparent Grey",
+    "imageUrl": "https://m.media-amazon.com/images/I/51z-VbLG9TL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 11.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0H96T1BNK",
+    "seller": {
+      "name": "BETAFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV 12pcs Gemfan 1409 3-Blade Propellers 1.0mm Shaft Transparent Grey",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B0CWNPZZXV": {
+    "id": "amazon-B0CWNPZZXV",
+    "providerId": "amazon",
+    "title": "SoloGood F405 55A FPV Stack ICM42688P F405 Flight Controller BLHELI_S 55A 4in1 ESC 30.5X30.5mm 2-6S for FPV Freestyle Drones Parts",
+    "imageUrl": "https://m.media-amazon.com/images/I/61LBaR9pWYL._AC_UL320_.jpg",
+    "price": {
+      "amount": 77.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0CWNPZZXV",
+    "rating": 4.2,
+    "ratingsCount": 29,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "SoloGood F405 55A FPV Stack ICM42688P F405 Flight Controller BLHELI_S 55A 4in1 ESC 30.5X30.5mm 2-6S for FPV Freestyle Drones Parts",
+      "mountingPattern": "30.5x30.5",
+      "cellCounts": [
+        "6S"
+      ],
+      "currentRatingA": 55,
+      "hasFC": true,
+      "hasESC": true
+    },
+    "fetchedAt": "2026-10-01T19:33:21.241Z"
+  },
+  "B0CPY31H6S": {
+    "id": "amazon-B0CPY31H6S",
+    "providerId": "amazon",
+    "title": "SoloGood F722 Flight Controller 30.5x30.5MM FC Stack with 4in1 60A ESC BLS8 Integrating 5V/10V Dual BEC for FPV RC Racing Drone Freestyle Quadcopt",
+    "imageUrl": "https://m.media-amazon.com/images/I/51RtujgSGZL._AC_UL320_.jpg",
+    "price": {
+      "amount": 83.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0CPY31H6S",
+    "rating": 4.1,
+    "ratingsCount": 29,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "SoloGood F722 Flight Controller 30.5x30.5MM FC Stack with 4in1 60A ESC BLS8 Integrating 5V/10V Dual BEC for FPV RC Racing Drone Freestyle Quadcopt",
+      "mountingPattern": "30.5x30.5",
+      "currentRatingA": 60,
+      "goggleEcosystem": "dji_o3",
+      "hasFC": true,
+      "hasESC": true
+    },
+    "fetchedAt": "2026-10-01T19:33:21.242Z"
+  },
+  "B0H8LYDRS8": {
+    "id": "amazon-B0H8LYDRS8",
+    "providerId": "amazon",
+    "title": "HGLRC SPECTER 25A AIO M2 HD/Analog VTX tuning parameter adjustment integrated AIO for FPV drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/51SnBxFmeXL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 79.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0H8LYDRS8",
+    "seller": {
+      "name": "HGLRC",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "HGLRC SPECTER 25A AIO M2 HD/Analog VTX tuning parameter adjustment integrated AIO for FPV drone",
+      "currentRatingA": 25,
+      "goggleEcosystem": "dji_o3",
+      "hasFC": false,
+      "hasESC": true
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0H94JBWJ7": {
+    "id": "amazon-B0H94JBWJ7",
+    "providerId": "amazon",
+    "title": "BETAFPV Matrix 5IN1 II 1S Brushless FC ELRS 2.4G RX 12A ESC 16MB Blackbox",
+    "imageUrl": "https://m.media-amazon.com/images/I/71DkCw8lG-L._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 63.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0H94JBWJ7",
+    "seller": {
+      "name": "BETAFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV Matrix 5IN1 II 1S Brushless FC ELRS 2.4G RX 12A ESC 16MB Blackbox",
+      "cellCounts": [
+        "1S"
+      ],
+      "protocol": "elrs_2_4",
+      "currentRatingA": 12,
+      "hasFC": true,
+      "hasESC": true
+    },
+    "fetchedAt": "2026-10-01T19:33:21.306Z"
+  },
+  "B07FTGVX27": {
+    "id": "amazon-B07FTGVX27",
+    "providerId": "amazon",
+    "title": "DJI O4 Air Unit Pro for FPV Drone, Digital Transmission System, 15ms Low Latency, 15km Max Range, 4K/120fps Video Recording, 1080p/100fps Live View, 155° FOV, 1/1.3-inch CMOS Sensor",
+    "imageUrl": "https://m.media-amazon.com/images/I/51P-HOGjzUL._AC_UL320_.jpg",
+    "price": {
+      "amount": 239,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B07FTGVX27",
+    "rating": 4.6,
+    "ratingsCount": 335,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "DJI O4 Air Unit Pro for FPV Drone, Digital Transmission System, 15ms Low Latency, 15km Max Range, 4K/120fps Video Recording, 1080p/100fps Live View, 155° FOV, 1/1.3-inch CMOS Sensor",
+      "protocol": "dji_native",
+      "goggleEcosystem": "dji_o4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.255Z"
+  },
+  "B0F3BWZZSY": {
+    "id": "amazon-B0F3BWZZSY",
+    "providerId": "amazon",
+    "title": "CADDXFPV Walksnail Avatar Pro VTX Kit – Low-Light FPV Air Unit",
+    "imageUrl": "https://m.media-amazon.com/images/I/51soPUPrZbL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 169.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0F3BWZZSY",
+    "rating": 4.4,
+    "ratingsCount": 80,
+    "seller": {
+      "name": "CADDXFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "CADDXFPV Walksnail Avatar Pro VTX Kit – Low-Light FPV Air Unit",
+      "goggleEcosystem": "walksnail",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0C2TK5JGR": {
+    "id": "amazon-B0C2TK5JGR",
+    "providerId": "amazon",
+    "title": "RunCam Phoenix 2 Joshua Edition Micro FPV Camera 1000TVL FOV 155° Super Global WDR Freestyle FPV Cam with 2.1mm Lens 4:3/16:9 Switchable for FPV Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/517H-+YDWdL._AC_UL320_.jpg",
+    "price": {
+      "amount": 39.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0C2TK5JGR",
+    "rating": 4.9,
+    "ratingsCount": 28,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RunCam Phoenix 2 Joshua Edition Micro FPV Camera 1000TVL FOV 155° Super Global WDR Freestyle FPV Cam with 2.1mm Lens 4:3/16:9 Switchable for FPV Drone",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.253Z"
+  },
+  "B0C2VBLM7W": {
+    "id": "amazon-B0C2VBLM7W",
+    "providerId": "amazon",
+    "title": "RunCam Phoenix 2 Micro FPV Camera 1000TVL FOV 155° Super Global WDR Day&Night Freestyle Cam with 2.1mm Lens 4:3/16:9 Switchable for FPV Drone,etc.",
+    "imageUrl": "https://m.media-amazon.com/images/I/511Ji0MtSEL._AC_UL320_.jpg",
+    "price": {
+      "amount": 39.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0C2VBLM7W",
+    "rating": 3.9,
+    "ratingsCount": 34,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RunCam Phoenix 2 Micro FPV Camera 1000TVL FOV 155° Super Global WDR Day&Night Freestyle Cam with 2.1mm Lens 4:3/16:9 Switchable for FPV Drone,etc.",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.253Z"
+  },
+  "B0BQ2FVKWN": {
+    "id": "amazon-B0BQ2FVKWN",
+    "providerId": "amazon",
+    "title": "FPV Camera RunCam Phoenix 2 SPV3 - Special Edition Micro Drone Camera with Lens Hood 5.8ghz FOV160°Global WDR 8.6g for RC FPV Car Plane Racing Drone",
+    "imageUrl": "https://m.media-amazon.com/images/I/61nrvCbH3yL._AC_UL320_.jpg",
+    "price": {
+      "amount": 29.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0BQ2FVKWN",
+    "rating": 4.5,
+    "ratingsCount": 174,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "FPV Camera RunCam Phoenix 2 SPV3 - Special Edition Micro Drone Camera with Lens Hood 5.8ghz FOV160°Global WDR 8.6g for RC FPV Car Plane Racing Drone",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.252Z"
+  },
+  "B0G32DWH6X": {
+    "id": "amazon-B0G32DWH6X",
+    "providerId": "amazon",
+    "title": "BETAFPV C03 FPV Camera 1/3''CMOS Sensor 1200TVL 2.1mm Lens 160°FOV NTSC 4:3 | Compatible with Indoor Micro Whoop Drone Quadcopter Like Air Series Drones Meteor75 Pro",
+    "imageUrl": "https://m.media-amazon.com/images/I/61cpMiB+-2L._AC_UL320_.jpg",
+    "price": {
+      "amount": 23.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0G32DWH6X",
+    "rating": 5,
+    "ratingsCount": 4,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "BETAFPV C03 FPV Camera 1/3''CMOS Sensor 1200TVL 2.1mm Lens 160°FOV NTSC 4:3 | Compatible with Indoor Micro Whoop Drone Quadcopter Like Air Series Drones Meteor75 Pro",
+      "frameSizeClass": "whoop",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.253Z"
+  },
+  "B08MQ4ZDVF": {
+    "id": "amazon-B08MQ4ZDVF",
+    "providerId": "amazon",
+    "title": "HGLRC Zeus350mW VTX 5V M2 M3 16x16 20x20 25.5x25.5 5.8GHz VTX Betaflight for FPV Racing Drone Quad (SMA)",
+    "imageUrl": "https://m.media-amazon.com/images/I/61xzgXuEEML._AC_UL320_.jpg",
+    "price": {
+      "amount": 26.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B08MQ4ZDVF",
+    "rating": 4.4,
+    "ratingsCount": 215,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "HGLRC Zeus350mW VTX 5V M2 M3 16x16 20x20 25.5x25.5 5.8GHz VTX Betaflight for FPV Racing Drone Quad (SMA)",
+      "mountingPattern": "unknown",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.250Z"
+  },
+  "B0BZY2M4BS": {
+    "id": "amazon-B0BZY2M4BS",
+    "providerId": "amazon",
+    "title": "RadioMaster 2.4GHz RP1 ELRS FPV Receiver ExpressLRS Nano Receiver Come with 65mm UFL T Antenna for TX16S TX12 Zorro ELRS RC Transmitter",
+    "imageUrl": "https://m.media-amazon.com/images/I/41HL+w6G9TL._AC_UL320_.jpg",
+    "price": {
+      "amount": 22.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0BZY2M4BS",
+    "rating": 4.7,
+    "ratingsCount": 190,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RadioMaster 2.4GHz RP1 ELRS FPV Receiver ExpressLRS Nano Receiver Come with 65mm UFL T Antenna for TX16S TX12 Zorro ELRS RC Transmitter",
+      "protocol": "elrs_2_4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.257Z"
+  },
+  "B0BGBKG635": {
+    "id": "amazon-B0BGBKG635",
+    "providerId": "amazon",
+    "title": "RadioMaster RP3 ELRS Receiver 2.4GHz ExpressLRS Nano Receiver FPV RX Module Receiver Long Range Low Latency for FPV Micro Drone Racing Drone Quadcopter",
+    "imageUrl": "https://m.media-amazon.com/images/I/41pKwbcyzWL._AC_UL320_.jpg",
+    "price": {
+      "amount": 24.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0BGBKG635",
+    "rating": 4.8,
+    "ratingsCount": 157,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RadioMaster RP3 ELRS Receiver 2.4GHz ExpressLRS Nano Receiver FPV RX Module Receiver Long Range Low Latency for FPV Micro Drone Racing Drone Quadcopter",
+      "protocol": "elrs_2_4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.257Z"
+  },
+  "B092J2QJ8S": {
+    "id": "amazon-B092J2QJ8S",
+    "providerId": "amazon",
+    "title": "Happymodel ELRS PP 2.4GHz RX SX1280 EXPRESSLRS Nano Long Range Receiver (EP1 RX)",
+    "imageUrl": "https://m.media-amazon.com/images/I/418ScU6FNFL._AC_UL320_.jpg",
+    "price": {
+      "amount": 25.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B092J2QJ8S",
+    "rating": 4.5,
+    "ratingsCount": 92,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Happymodel ELRS PP 2.4GHz RX SX1280 EXPRESSLRS Nano Long Range Receiver (EP1 RX)",
+      "protocol": "elrs_2_4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.257Z"
+  },
+  "B0HCTWSDLX": {
+    "id": "amazon-B0HCTWSDLX",
+    "providerId": "amazon",
+    "title": "RadioMaster Bandit BR3 915MHz ExpressLRS Receiver – 500mW Telemetry, TCXO, 0402 Components, Dual T-Antenna, Long-Range ELRS Rx for FPV",
+    "imageUrl": "https://m.media-amazon.com/images/I/61R35XJD3hL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 37.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0HCTWSDLX",
+    "seller": {
+      "name": "RadioMaster",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RadioMaster Bandit BR3 915MHz ExpressLRS Receiver – 500mW Telemetry, TCXO, 0402 Components, Dual T-Antenna, Long-Range ELRS Rx for FPV",
+      "protocol": "elrs_2_4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B079WW2YG5": {
+    "id": "amazon-B079WW2YG5",
+    "providerId": "amazon",
+    "title": "Team Blacksheep TBS Crossfire Nano Rx (Special Edition)",
+    "imageUrl": "https://m.media-amazon.com/images/I/41TJhtgw5NL._AC_UL320_.jpg",
+    "price": {
+      "amount": 40.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B079WW2YG5",
+    "rating": 4.5,
+    "ratingsCount": 161,
+    "seller": {
+      "name": "Team Blacksheep",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Team Blacksheep TBS Crossfire Nano Rx (Special Edition)",
+      "protocol": "crossfire",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B07KT9XFSL": {
+    "id": "amazon-B07KT9XFSL",
+    "providerId": "amazon",
+    "title": "RC Receiver, FS-A8S 2.4G 8CH Mini Receiver w/PPM i-Bus SBUS Output for FS-i4 FS-i6 FS-i6S",
+    "imageUrl": "https://m.media-amazon.com/images/I/51c4TdnHgpL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 18.91,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B07KT9XFSL",
+    "rating": 4.1,
+    "ratingsCount": 95,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RC Receiver, FS-A8S 2.4G 8CH Mini Receiver w/PPM i-Bus SBUS Output for FS-i4 FS-i6 FS-i6S",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B074QHJRBC": {
+    "id": "amazon-B074QHJRBC",
+    "providerId": "amazon",
+    "title": "FrSky R-XSR Mini Redundancy Receiver 16CH SBUS/CPPM Output Full Range Telemetry ACCST D16 & ACCESS Compatible Lightweight for FPV Racing Drones",
+    "imageUrl": "https://m.media-amazon.com/images/I/41otA9D+4WL._AC_SY300_SX300_QL70_FMwebp_.jpg",
+    "price": {
+      "amount": 22.79,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B074QHJRBC",
+    "rating": 4.5,
+    "ratingsCount": 763,
+    "seller": {
+      "name": "FrSky",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "FrSky R-XSR Mini Redundancy Receiver 16CH SBUS/CPPM Output Full Range Telemetry ACCST D16 & ACCESS Compatible Lightweight for FPV Racing Drones",
+      "protocol": "frsky_d16",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B07JPB4BCD": {
+    "id": "amazon-B07JPB4BCD",
+    "providerId": "amazon",
+    "title": "OVONIC 6S Lipo Battery 100C 1300mAh 22.2V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter",
+    "imageUrl": "https://m.media-amazon.com/images/I/61e0Wu-TgrL._AC_UL320_.jpg",
+    "price": {
+      "amount": 30.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B07JPB4BCD",
+    "rating": 4.5,
+    "ratingsCount": 349,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "OVONIC 6S Lipo Battery 100C 1300mAh 22.2V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter",
+      "cellCounts": [
+        "6S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.258Z"
+  },
+  "B0CGR7TQ44": {
+    "id": "amazon-B0CGR7TQ44",
+    "providerId": "amazon",
+    "title": "Zeee 6S Lipo Battery 1300mAh 22.2V 120C with XT60 Plug (2 Pack) | RC Battery for FPV Drone Quadcopter Helicopter Airplane RC Boat Car Racing Models",
+    "imageUrl": "https://m.media-amazon.com/images/I/71O3ZPPmrZL._AC_UL320_.jpg",
+    "price": {
+      "amount": 64.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0CGR7TQ44",
+    "rating": 4.6,
+    "ratingsCount": 69,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Zeee 6S Lipo Battery 1300mAh 22.2V 120C with XT60 Plug (2 Pack) | RC Battery for FPV Drone Quadcopter Helicopter Airplane RC Boat Car Racing Models",
+      "cellCounts": [
+        "6S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.259Z"
+  },
+  "B0CGRBYCY7": {
+    "id": "amazon-B0CGRBYCY7",
+    "providerId": "amazon",
+    "title": "Zeee 6S 1500mAh Lipo Battery 22.2V 120C with XT60 Plug (2 Pack) | RC Battery for FPV Drone Quadcopter Helicopter Airplane RC Boat Car Racing Models",
+    "imageUrl": "https://m.media-amazon.com/images/I/712PNsKY0QL._AC_UL320_.jpg",
+    "price": {
+      "amount": 70.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0CGRBYCY7",
+    "rating": 4.4,
+    "ratingsCount": 43,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Zeee 6S 1500mAh Lipo Battery 22.2V 120C with XT60 Plug (2 Pack) | RC Battery for FPV Drone Quadcopter Helicopter Airplane RC Boat Car Racing Models",
+      "cellCounts": [
+        "6S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.259Z"
+  },
+  "B0784BB8F5": {
+    "id": "amazon-B0784BB8F5",
+    "providerId": "amazon",
+    "title": "OVONIC 4s Lipo Battery 100C 1300mAh 14.8V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter",
+    "imageUrl": "https://m.media-amazon.com/images/I/61PQkJlxqsL._AC_UL320_.jpg",
+    "price": {
+      "amount": 18.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0784BB8F5",
+    "rating": 4.5,
+    "ratingsCount": 504,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "OVONIC 4s Lipo Battery 100C 1300mAh 14.8V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter",
+      "cellCounts": [
+        "4S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.265Z"
+  },
+  "B07Y68JX7H": {
+    "id": "amazon-B07Y68JX7H",
+    "providerId": "amazon",
+    "title": "Zeee 4S Lipo Battery 1500mAh 14.8V 120C Graphene Battery with XT60 Plug for FPV Drone Quadcopter Helicopter Airplane RC Boat RC Car RC Models(2 Pack)",
+    "imageUrl": "https://m.media-amazon.com/images/I/51LSkDNDuNL._AC_UL320_.jpg",
+    "price": {
+      "amount": 38.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B07Y68JX7H",
+    "rating": 4.5,
+    "ratingsCount": 488,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Zeee 4S Lipo Battery 1500mAh 14.8V 120C Graphene Battery with XT60 Plug for FPV Drone Quadcopter Helicopter Airplane RC Boat RC Car RC Models(2 Pack)",
+      "cellCounts": [
+        "4S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.262Z"
+  },
+  "B0821YX6JB": {
+    "id": "amazon-B0821YX6JB",
+    "providerId": "amazon",
+    "title": "OVONIC 4s Lipo Battery 100C 1550mAh 14.8V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter(2 Packs)",
+    "imageUrl": "https://m.media-amazon.com/images/I/71l38k5FwjL._AC_UL320_.jpg",
+    "price": {
+      "amount": 34.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0821YX6JB",
+    "rating": 4.5,
+    "ratingsCount": 428,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "OVONIC 4s Lipo Battery 100C 1550mAh 14.8V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter(2 Packs)",
+      "cellCounts": [
+        "4S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.265Z"
+  },
+  "B0FCS9NJ1K": {
+    "id": "amazon-B0FCS9NJ1K",
+    "providerId": "amazon",
+    "title": "TATTU R-Line Version 6.0 6S Lipo Battery 22.2V 160C 1300mAh Lipo Battery Pack with XT60 Plug for Racing(ST Stick Version)",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Ft7xyAyfL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 37.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0FCS9NJ1K",
+    "rating": 4.1,
+    "ratingsCount": 63,
+    "seller": {
+      "name": "TATTU",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "TATTU R-Line Version 6.0 6S Lipo Battery 22.2V 160C 1300mAh Lipo Battery Pack with XT60 Plug for Racing(ST Stick Version)",
+      "cellCounts": [
+        "6S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0BG85S1WZ": {
+    "id": "amazon-B0BG85S1WZ",
+    "providerId": "amazon",
+    "title": "TATTU R-Line Version 5.0 6S Lipo Battery 22.2V 150C 1400mAh Lipo Battery Pack with XT60 Plug for Racing",
+    "imageUrl": "https://m.media-amazon.com/images/I/61sJ8xJmQ4L._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 40.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0BG85S1WZ",
+    "rating": 4.6,
+    "ratingsCount": 54,
+    "seller": {
+      "name": "TATTU",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "TATTU R-Line Version 5.0 6S Lipo Battery 22.2V 150C 1400mAh Lipo Battery Pack with XT60 Plug for Racing",
+      "cellCounts": [
+        "6S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0DN1P32DM": {
+    "id": "amazon-B0DN1P32DM",
+    "providerId": "amazon",
+    "title": "CNHL 1300mAh 6S Lipo Battery 22.2V 130C with XT60 Plug (2 Packs)",
+    "imageUrl": "https://m.media-amazon.com/images/I/51l+Ov2l6eL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 69.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0DN1P32DM",
+    "rating": 4.5,
+    "ratingsCount": 28,
+    "seller": {
+      "name": "CNHL",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "CNHL 1300mAh 6S Lipo Battery 22.2V 130C with XT60 Plug (2 Packs)",
+      "cellCounts": [
+        "6S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0DN67PXJ6": {
+    "id": "amazon-B0DN67PXJ6",
+    "providerId": "amazon",
+    "title": "CNHL Black Series 1500mAh 4S Lipo Battery 14.8V 130C XT60 Plug (2 Packs)",
+    "imageUrl": "https://m.media-amazon.com/images/I/61P8qTw8xdL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 49.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0DN67PXJ6",
+    "rating": 4.8,
+    "ratingsCount": 25,
+    "seller": {
+      "name": "CNHL",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "CNHL Black Series 1500mAh 4S Lipo Battery 14.8V 130C XT60 Plug (2 Packs)",
+      "cellCounts": [
+        "4S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0891QDKWD": {
+    "id": "amazon-B0891QDKWD",
+    "providerId": "amazon",
+    "title": "OVONIC 4s Lipo Battery 120C 1300mAh 14.8V Lipo Battery with XT60 Plug for RC FPV Racing Drone Quadcopter(2 Packs)",
+    "imageUrl": "https://m.media-amazon.com/images/I/715LB4tiacL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 36.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0891QDKWD",
+    "rating": 4.5,
+    "ratingsCount": 70,
+    "seller": {
+      "name": "OVONIC",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "OVONIC 4s Lipo Battery 120C 1300mAh 14.8V Lipo Battery with XT60 Plug for RC FPV Racing Drone Quadcopter(2 Packs)",
+      "cellCounts": [
+        "4S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B07DNSRP5W": {
+    "id": "amazon-B07DNSRP5W",
+    "providerId": "amazon",
+    "title": "Tattu 850mAh 4s 95C 14.8V R-Line Lipo Battery Pack with XT30 Plug",
+    "imageUrl": "https://m.media-amazon.com/images/I/61L0hRVT1sL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 22.44,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B07DNSRP5W",
+    "rating": 4.4,
+    "ratingsCount": 243,
+    "seller": {
+      "name": "Tattu",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Tattu 850mAh 4s 95C 14.8V R-Line Lipo Battery Pack with XT30 Plug",
+      "cellCounts": [
+        "4S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B08GLQT3TX": {
+    "id": "amazon-B08GLQT3TX",
+    "providerId": "amazon",
+    "title": "Zeee Premium Series 4S Lipo Battery 650mAh 14.8V 100C with XT30 Plug for FPV Racing Drone Quadcopter Helicopter Airplane RC Boat RC Car RC Models(2 Pack)",
+    "imageUrl": "https://m.media-amazon.com/images/I/51faJ1fgjDL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 28.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B08GLQT3TX",
+    "rating": 4,
+    "ratingsCount": 101,
+    "seller": {
+      "name": "Zeee",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Zeee Premium Series 4S Lipo Battery 650mAh 14.8V 100C with XT30 Plug for FPV Racing Drone Quadcopter Helicopter Airplane RC Boat RC Car RC Models(2 Pack)",
+      "cellCounts": [
+        "4S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0D2Y382K8": {
+    "id": "amazon-B0D2Y382K8",
+    "providerId": "amazon",
+    "title": "OVONIC 4S 750mAh Lipo Battery 14.8V 110C Battery with XT30 Plug for RC Car Truck RC Vehicles Boat Drone RC Airplane Quadcopter Helicopter FPV Racing Hobby Models [1 Package Including 2 Batteries]",
+    "imageUrl": "https://m.media-amazon.com/images/I/61umqTnA9RL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 37.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0D2Y382K8",
+    "rating": 4.3,
+    "ratingsCount": 17,
+    "seller": {
+      "name": "OVONIC",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "OVONIC 4S 750mAh Lipo Battery 14.8V 110C Battery with XT30 Plug for RC Car Truck RC Vehicles Boat Drone RC Airplane Quadcopter Helicopter FPV Racing Hobby Models [1 Package Including 2 Batteries]",
+      "cellCounts": [
+        "4S"
+      ],
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0CG93QM4T": {
+    "id": "amazon-B0CG93QM4T",
+    "providerId": "amazon",
+    "title": "Radiomaster Pocket ELRS Hall Gimbal Transmitter Remote Control Portable Lightweight Built in LED Light Foldable Antenna（Black Mode 2）",
+    "imageUrl": "https://m.media-amazon.com/images/I/61D3pYQWddL._AC_UL320_.jpg",
+    "price": {
+      "amount": 78.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0CG93QM4T",
+    "rating": 4.3,
+    "ratingsCount": 170,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Radiomaster Pocket ELRS Hall Gimbal Transmitter Remote Control Portable Lightweight Built in LED Light Foldable Antenna（Black Mode 2）",
+      "protocol": "elrs_2_4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.258Z"
+  },
+  "B0BTN1KXMT": {
+    "id": "amazon-B0BTN1KXMT",
+    "providerId": "amazon",
+    "title": "RadioMaster Boxer 2.4GHz 16CH Hall Gimbals Radio Controller with Carrying Case, Mode 2 (ELRS)",
+    "imageUrl": "https://m.media-amazon.com/images/I/51XbSSvy+2L._AC_SY300_SX300_QL70_FMwebp_.jpg",
+    "price": {
+      "amount": 179.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0BTN1KXMT",
+    "rating": 4.6,
+    "ratingsCount": 78,
+    "seller": {
+      "name": "RadioMaster",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RadioMaster Boxer 2.4GHz 16CH Hall Gimbals Radio Controller with Carrying Case, Mode 2 (ELRS)",
+      "protocol": "elrs_2_4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B09XWSNTR8": {
+    "id": "amazon-B09XWSNTR8",
+    "providerId": "amazon",
+    "title": "RadioMaster TX16S Mark II 2.4GHz 16 Channel EdgeTX Radio Transmitter Mode 2 (ELRS w/Hall Gimbals)",
+    "imageUrl": "https://m.media-amazon.com/images/I/51JDtFp7gRL._AC_UL320_.jpg",
+    "price": {
+      "amount": 239.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B09XWSNTR8",
+    "rating": 4.5,
+    "ratingsCount": 49,
+    "seller": {
+      "name": "RadioMaster",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RadioMaster TX16S Mark II 2.4GHz 16 Channel EdgeTX Radio Transmitter Mode 2 (ELRS w/Hall Gimbals)",
+      "protocol": "elrs_2_4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0GVW2RKBF": {
+    "id": "amazon-B0GVW2RKBF",
+    "providerId": "amazon",
+    "title": "RadioMaster TX16S MK3 ELRS 2.4GHz/900MHz Dual Band 16Ch Gemini Remote Controller (Black)",
+    "imageUrl": "https://m.media-amazon.com/images/I/51lfAEoEDqL._AC_UL320_.jpg",
+    "price": {
+      "amount": 239.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0GVW2RKBF",
+    "rating": 5,
+    "ratingsCount": 5,
+    "seller": {
+      "name": "RadioMaster",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "RadioMaster TX16S MK3 ELRS 2.4GHz/900MHz Dual Band 16Ch Gemini Remote Controller (Black)",
+      "protocol": "elrs_900",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0BYK9Y149": {
+    "id": "amazon-B0BYK9Y149",
+    "providerId": "amazon",
+    "title": "FS-i6X Transmitter and FS-iA10B 10-CH Receiver for RC Models Flysky",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lP+okppdL._AC_SX342_SY445_QL70_ML2_.jpg",
+    "price": {
+      "amount": 61.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0BYK9Y149",
+    "rating": 4.7,
+    "ratingsCount": 178,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "FS-i6X Transmitter and FS-iA10B 10-CH Receiver for RC Models Flysky",
+      "protocol": "flysky_afhds",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0FJFL51RV": {
+    "id": "amazon-B0FJFL51RV",
+    "providerId": "amazon",
+    "title": "C8 ELRS V3 8CH 2.4GHz RC Radio Transmitter with Nano Receiver CR8 for FPV Drones/Tiny Whoop/Fixed Wing,FPV Drone Simulator Controller for Beginner,Mode 2 (C8 ELRS Controller & Receiver)",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Zc48FtRPL._AC_UL320_.jpg",
+    "price": {
+      "amount": 49.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0FJFL51RV",
+    "rating": 3.9,
+    "ratingsCount": 36,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "C8 ELRS V3 8CH 2.4GHz RC Radio Transmitter with Nano Receiver CR8 for FPV Drones/Tiny Whoop/Fixed Wing,FPV Drone Simulator Controller for Beginner,Mode 2 (C8 ELRS Controller & Receiver)",
+      "protocol": "elrs_2_4",
+      "frameSizeClass": "whoop",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.276Z"
+  },
+  "B0CS6L6D6J": {
+    "id": "amazon-B0CS6L6D6J",
+    "providerId": "amazon",
+    "title": "DJI Goggles 3, FPV Goggles with Stunning Micro-OLED Screens, Immersive Flight Experience, O4 HD Video Transmission, Adjustable Diopters, Wireless Streaming, Drone Goggles with Real View PiP",
+    "imageUrl": "https://m.media-amazon.com/images/I/6184JUNS83L._AC_UY218_.jpg",
+    "price": {
+      "amount": 569,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0CS6L6D6J",
+    "rating": 4.6,
+    "ratingsCount": 617,
+    "seller": {
+      "name": "DJI",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "DJI Goggles 3, FPV Goggles with Stunning Micro-OLED Screens, Immersive Flight Experience, O4 HD Video Transmission, Adjustable Diopters, Wireless Streaming, Drone Goggles with Real View PiP",
+      "goggleEcosystem": "dji_o4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.258Z"
+  },
+  "B0H51LYFRG": {
+    "id": "amazon-B0H51LYFRG",
+    "providerId": "amazon",
+    "title": "DJI Goggles 3 FPV Goggles with Micro-OLED Screens, O4 HD Video Transmission, Adjustable Diopters, Real View PiP, Wireless Streaming Bundle with Lens Cleaning Kit",
+    "imageUrl": "https://m.media-amazon.com/images/I/61gT2R9eYZL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 599,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0H51LYFRG",
+    "rating": 5,
+    "ratingsCount": 6,
+    "seller": {
+      "name": "DJI",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "DJI Goggles 3 FPV Goggles with Micro-OLED Screens, O4 HD Video Transmission, Adjustable Diopters, Real View PiP, Wireless Streaming Bundle with Lens Cleaning Kit",
+      "goggleEcosystem": "dji_o4",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B0F3C6P5LV": {
+    "id": "amazon-B0F3C6P5LV",
+    "providerId": "amazon",
+    "title": "CADDXFPV Walksnail Goggles L, 1080p 4.5-Inch FPV Goggles, Head Tracking",
+    "imageUrl": "https://m.media-amazon.com/images/I/714v1ZNnH5L._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 209.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0F3C6P5LV",
+    "rating": 4.4,
+    "ratingsCount": 54,
+    "seller": {
+      "name": "CADDXFPV",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "CADDXFPV Walksnail Goggles L, 1080p 4.5-Inch FPV Goggles, Head Tracking",
+      "goggleEcosystem": "walksnail",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B08ZXQW67F": {
+    "id": "amazon-B08ZXQW67F",
+    "providerId": "amazon",
+    "title": "EV800D FPV Goggles with DVR 5.8G 40CH 5 Inch 800x480 Build in Antenna for Analog FPV Camera and Transmitter FPV Drone RC Car",
+    "imageUrl": "https://m.media-amazon.com/images/I/512VPKmRCrL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "price": {
+      "amount": 159.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B08ZXQW67F",
+    "rating": 4,
+    "ratingsCount": 161,
+    "seller": {
+      "name": "SoloGood",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "EV800D FPV Goggles with DVR 5.8G 40CH 5 Inch 800x480 Build in Antenna for Analog FPV Camera and Transmitter FPV Drone RC Car",
+      "mountingPattern": "unknown",
+      "frameSizeClass": "freestyle_5",
+      "goggleEcosystem": "analog",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.305Z"
+  },
+  "B08377635N": {
+    "id": "amazon-B08377635N",
+    "providerId": "amazon",
+    "title": "Fat Shark Recon Echo DVR FPV Goggles and Camera & Transmitter Combo - Fixed-Focus Prime Lens, B3 Mount, White",
+    "imageUrl": "https://m.media-amazon.com/images/I/61zoDzPweyL._AC_UL320_.jpg",
+    "price": {
+      "amount": 159,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B08377635N",
+    "rating": 4.1,
+    "ratingsCount": 34,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "Fat Shark Recon Echo DVR FPV Goggles and Camera & Transmitter Combo - Fixed-Focus Prime Lens, B3 Mount, White",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.255Z"
+  },
+  "B0CDLPG247": {
+    "id": "amazon-B0CDLPG247",
+    "providerId": "amazon",
+    "title": "5.8G FPV Goggles with Antennas: 3 Inch Screen 5.8G 40CH Build in Battery Video Headset for Analog FPV camera and Transmitter FPV Drone RC Car Airplane RC Hobbies by Speedybee",
+    "imageUrl": "https://m.media-amazon.com/images/I/61IVFHsKnGL._AC_UL320_.jpg",
+    "price": {
+      "amount": 89.99,
+      "currency": "USD"
+    },
+    "purchaseUrl": "https://www.amazon.com/dp/B0CDLPG247",
+    "rating": 3.8,
+    "ratingsCount": 113,
+    "seller": {
+      "name": "Amazon",
+      "verified": false
+    },
+    "inStock": true,
+    "matchedSpec": {
+      "raw": "5.8G FPV Goggles with Antennas: 3 Inch Screen 5.8G 40CH Build in Battery Video Headset for Analog FPV camera and Transmitter FPV Drone RC Car Airplane RC Hobbies by Speedybee",
+      "frameSizeClass": "toothpick_3",
+      "goggleEcosystem": "analog",
+      "hasFC": false,
+      "hasESC": false
+    },
+    "fetchedAt": "2026-10-01T19:33:21.255Z"
+  }
+}

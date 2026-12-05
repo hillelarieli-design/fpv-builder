@@ -1,0 +1,175 @@
+{
+  "category": "props",
+  "key": "freestyle_5",
+  "requirements": [
+    "Airframe: 5\" Freestyle",
+    "Propeller size: up to 5\" — tri-blade",
+    "Motor shaft / prop bore: 1.5mm"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "HQProp Ethix S5 5X4X3 Tri-Blade Propellers",
+      "why": "On the curated parts list for a 5\" Freestyle 4S build. 4.9★ from 52 ratings.",
+      "listing": {
+        "id": "amazon-B0BX9ZKD8M",
+        "providerId": "amazon",
+        "title": "16pcs HQProp Ethix S5 5x4x3 Smooth FPV Tri-Blade Props RC Drone Quad 5mm Shaft",
+        "imageUrl": "https://m.media-amazon.com/images/I/51+qb87xROL._AC_UL320_.jpg",
+        "price": {
+          "amount": 17.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0BX9ZKD8M",
+        "rating": 4.9,
+        "ratingsCount": 52,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "16pcs HQProp Ethix S5 5x4x3 Smooth FPV Tri-Blade Props RC Drone Quad 5mm Shaft",
+          "mountingPattern": "unknown",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.788Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "HQProp Ethix S3 Watermelon 5X3.1X3 Tri-Blade Propellers",
+      "why": "On the curated parts list for a 5\" Freestyle 4S build. 5★ from 15 ratings.",
+      "listing": {
+        "id": "amazon-B0D6G8D4P5",
+        "providerId": "amazon",
+        "title": "16pcs Fpv Drone Props Propeller: HQProp Ethix S3 Watermelon 5x3.1x3 Tri-Blade 5 Inch Props for 4S 6S FPV Freestyle Racing,8xCW 8xCCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/61eJsY2yRbL._AC_UL320_.jpg",
+        "price": {
+          "amount": 16.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0D6G8D4P5",
+        "rating": 5,
+        "ratingsCount": 15,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "16pcs Fpv Drone Props Propeller: HQProp Ethix S3 Watermelon 5x3.1x3 Tri-Blade 5 Inch Props for 4S 6S FPV Freestyle Racing,8xCW 8xCCW",
+          "mountingPattern": "unknown",
+          "cellCounts": [
+            "4S"
+          ],
+          "frameSizeClass": "freestyle_5",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.799Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "Gemfan Hurricane 51466 V2 Tri-Blade Propellers",
+      "why": "On the curated parts list for a 5\" Freestyle 4S build. 4.9★ from 13 ratings.",
+      "listing": {
+        "id": "amazon-B0FSKCH91K",
+        "providerId": "amazon",
+        "title": "[20 pcs] GEMFAN 5\" Propeller 51466V2, 5 inch High Performance 3-Blades Props for FPV Drone RC Models 10CW 10CCW, 5 Color Mix",
+        "imageUrl": "https://m.media-amazon.com/images/I/71tCsLWFEML._AC_UL320_.jpg",
+        "price": {
+          "amount": 17.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FSKCH91K",
+        "rating": 4.9,
+        "ratingsCount": 13,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "[20 pcs] GEMFAN 5\" Propeller 51466V2, 5 inch High Performance 3-Blades Props for FPV Drone RC Models 10CW 10CCW, 5 Color Mix",
+          "frameSizeClass": "freestyle_5",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.799Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "16pcs Fpv Drone Props Propeller: Gemfan Hurricane",
+      "why": "4.9★ from 24 ratings. Propeller size: 5\" — fits a 5\" Freestyle (max 5\")",
+      "listing": {
+        "id": "amazon-B0D3PL7RVB",
+        "providerId": "amazon",
+        "title": "16pcs Fpv Drone Props Propeller: Gemfan Hurricane 51499 Tri-Blade 5 Inch Props for 4S 6S FPV Freestyle Racing, 8xCW 8xCCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/715xHrup88L._AC_UL320_.jpg",
+        "price": {
+          "amount": 19.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0D3PL7RVB",
+        "rating": 4.9,
+        "ratingsCount": 24,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "16pcs Fpv Drone Props Propeller: Gemfan Hurricane 51499 Tri-Blade 5 Inch Props for 4S 6S FPV Freestyle Racing, 8xCW 8xCCW",
+          "cellCounts": [
+            "4S"
+          ],
+          "frameSizeClass": "freestyle_5",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.572Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "Gemfan Hurricane 51477 3-Blades PC Props Compatible",
+      "why": "5★ from 10 ratings. Propeller size: 5.1\" — fits a 5\" Freestyle (max 5\")",
+      "listing": {
+        "id": "amazon-B093L5VMP4",
+        "providerId": "amazon",
+        "title": "Gemfan Hurricane 51477 3-Blades PC Props Compatible 2206-2407 Brushless Motor for Popo RC Quadcopter FPV Racing Drone 16pcs 8CW 8CCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/51V6bqrbrJS._AC_UL320_.jpg",
+        "price": {
+          "amount": 17.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B093L5VMP4",
+        "rating": 5,
+        "ratingsCount": 10,
+        "seller": {
+          "name": "Gemfan",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Gemfan Hurricane 51477 3-Blades PC Props Compatible 2206-2407 Brushless Motor for Popo RC Quadcopter FPV Racing Drone 16pcs 8CW 8CCW",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.592Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:45.820Z",
+  "model": "curated parts list + saved listings",
+  "source": "cache"
+}

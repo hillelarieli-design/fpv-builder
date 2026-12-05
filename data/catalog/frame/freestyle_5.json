@@ -1,0 +1,171 @@
+{
+  "category": "frame",
+  "key": "freestyle_5",
+  "requirements": [
+    "Airframe: 5\" Freestyle",
+    "Takes props up to 5\"",
+    "Stack mounting: 20x20 or 30.5x30.5mm",
+    "Camera mount: nano_14mm or micro_19mm"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "225mm FPV Racing Drone Frame Carbon Fiber",
+      "why": "Best rated of the parts that fit — 4.6★ from 123 ratings. Airframe: reads as a 5\" Freestyle frame",
+      "listing": {
+        "id": "amazon-B082SPT5D9",
+        "providerId": "amazon",
+        "title": "225mm FPV Racing Drone Frame Carbon Fiber 5 inch Quadcopter Freestyle Frame Kit with Lipo Battery Strap",
+        "imageUrl": "https://m.media-amazon.com/images/I/717Y9ZhMgBL._AC_UL320_.jpg",
+        "price": {
+          "amount": 34.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B082SPT5D9",
+        "rating": 4.6,
+        "ratingsCount": 123,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "225mm FPV Racing Drone Frame Carbon Fiber 5 inch Quadcopter Freestyle Frame Kit with Lipo Battery Strap",
+          "frameSizeClass": "freestyle_5",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.585Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "Readytosky 250mm FPV Racing Drone Frame 5",
+      "why": "4.4★ from 184 ratings. Airframe: reads as a 5\" Freestyle frame",
+      "listing": {
+        "id": "amazon-B01HLS76DW",
+        "providerId": "amazon",
+        "title": "Readytosky 250mm FPV Racing Drone Frame 5 Inch Carbon Fiber Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/610+7weCc5L._AC_UL320_.jpg",
+        "price": {
+          "amount": 27.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B01HLS76DW",
+        "rating": 4.4,
+        "ratingsCount": 184,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Readytosky 250mm FPV Racing Drone Frame 5 Inch Carbon Fiber Quadcopter",
+          "frameSizeClass": "freestyle_5",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.585Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "YoungRC HD5 5inch FPV Racing Drone Frame",
+      "why": "4.5★ from 21 ratings. Airframe: reads as a 5\" Freestyle frame",
+      "listing": {
+        "id": "amazon-B0BG8BJP4Q",
+        "providerId": "amazon",
+        "title": "YoungRC HD5 5inch FPV Racing Drone Frame",
+        "imageUrl": "https://m.media-amazon.com/images/I/71yZSHOra1L._AC_UL320_.jpg",
+        "price": {
+          "amount": 39.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0BG8BJP4Q",
+        "rating": 4.5,
+        "ratingsCount": 21,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "YoungRC HD5 5inch FPV Racing Drone Frame",
+          "frameSizeClass": "freestyle_5",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.585Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "Readytosky Light 220mm FPV Racing Drone Frame",
+      "why": "4.8★ from 7 ratings. Airframe: reads as a 5\" Freestyle frame",
+      "listing": {
+        "id": "amazon-B0BTQVLV5Z",
+        "providerId": "amazon",
+        "title": "Readytosky Light 220mm FPV Racing Drone Frame Kit for 5\" Propellers",
+        "imageUrl": "https://m.media-amazon.com/images/I/61fbk3Vng6L._AC_UL320_.jpg",
+        "price": {
+          "amount": 26.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0BTQVLV5Z",
+        "rating": 4.8,
+        "ratingsCount": 7,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Readytosky Light 220mm FPV Racing Drone Frame Kit for 5\" Propellers",
+          "frameSizeClass": "freestyle_5",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.585Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "Volador VD5 O4 Pro Deadcat 5\" FPV",
+      "why": "4.6★ from 8 ratings. Airframe: reads as a 5\" Freestyle frame",
+      "listing": {
+        "id": "amazon-B0F3KTBWZ1",
+        "providerId": "amazon",
+        "title": "Volador VD5 O4 Pro Deadcat 5\" FPV Drone Freestyle Frame Carbon 6mm Arm",
+        "imageUrl": "https://m.media-amazon.com/images/I/512kRT7nYUL._AC_UL320_.jpg",
+        "price": {
+          "amount": 76.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0F3KTBWZ1",
+        "rating": 4.6,
+        "ratingsCount": 8,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Volador VD5 O4 Pro Deadcat 5\" FPV Drone Freestyle Frame Carbon 6mm Arm",
+          "frameSizeClass": "freestyle_5",
+          "goggleEcosystem": "dji_o4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.585Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

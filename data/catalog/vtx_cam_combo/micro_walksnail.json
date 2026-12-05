@@ -1,0 +1,107 @@
+{
+  "category": "vtx_cam_combo",
+  "key": "micro_walksnail",
+  "requirements": [
+    "Camera size: nano_14mm or micro_19mm",
+    "Video: WALKSNAIL digital",
+    "Air unit bay: micro-class"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "Walksnail Avatar HD Mini 1S Lite Kit",
+      "why": "On the curated parts list for a 3\" Toothpick 4S build. 5★ from 8 ratings.",
+      "listing": {
+        "id": "amazon-B0GX12TJSL",
+        "providerId": "amazon",
+        "title": "CADDXFPV Walksnail Ascent Lite VTX Kit – Digital FPV Air Unit",
+        "imageUrl": "https://m.media-amazon.com/images/I/51nxQ2szIKL._AC_UL320_.jpg",
+        "price": {
+          "amount": 55.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0GX12TJSL",
+        "rating": 5,
+        "ratingsCount": 8,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "CADDXFPV Walksnail Ascent Lite VTX Kit – Digital FPV Air Unit",
+          "goggleEcosystem": "walksnail",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.801Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "Walksnail Avatar HD Moonlight Kit (4K Camera + VTX)",
+      "why": "On the curated parts list for a 3\" Toothpick 4S build. 4.2★ from 55 ratings.",
+      "listing": {
+        "id": "amazon-B0F3CL81PF",
+        "providerId": "amazon",
+        "title": "CADDXFPV Walksnail Moonlight Kit, 4K/60fps Low-Light FPV Air Unit | 1/1.8-inch starlight sensor, dual antennas, EIS and Gyroflow support, plus up to 256GB U3 microSD recording",
+        "imageUrl": "https://m.media-amazon.com/images/I/61OSnnwAukL._AC_UL320_.jpg",
+        "price": {
+          "amount": 179.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0F3CL81PF",
+        "rating": 4.2,
+        "ratingsCount": 55,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "CADDXFPV Walksnail Moonlight Kit, 4K/60fps Low-Light FPV Air Unit | 1/1.8-inch starlight sensor, dual antennas, EIS and Gyroflow support, plus up to 256GB U3 microSD recording",
+          "goggleEcosystem": "walksnail",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.792Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "Walksnail Avatar HD Kit V2 (Camera + VTX)",
+      "why": "On the curated parts list for a 3\" Toothpick 4S build. 3.9★ from 6 ratings.",
+      "listing": {
+        "id": "amazon-B0GWLVS2NS",
+        "providerId": "amazon",
+        "title": "CADDXFPV Walksnail Avatar GT2 VTX Kit – 20km Long-Range FPV Air Unit | 2W Smart Power, Auto Frequency Selection, 1080P Video, 160° FOV, 22ms Latency, Type-C Support for FPV Drones & RC Cars",
+        "imageUrl": "https://m.media-amazon.com/images/I/61woSqAGp-L._AC_UL320_.jpg",
+        "price": {
+          "amount": 199.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0GWLVS2NS",
+        "rating": 3.9,
+        "ratingsCount": 6,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "CADDXFPV Walksnail Avatar GT2 VTX Kit – 20km Long-Range FPV Air Unit | 2W Smart Power, Auto Frequency Selection, 1080P Video, 160° FOV, 22ms Latency, Type-C Support for FPV Drones & RC Cars",
+          "goggleEcosystem": "walksnail",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.790Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:45.820Z",
+  "model": "curated parts list",
+  "source": "curated"
+}

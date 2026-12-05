@@ -1,0 +1,149 @@
+{
+  "category": "motor",
+  "key": "freestyle_5_4S",
+  "requirements": [
+    "Airframe: 5\" Freestyle",
+    "Battery: 4S",
+    "Motor KV: 2400–2750KV for 4S",
+    "Motor stator sizes: 2004, 2205, 2206, 2207, 2207.5, 2306, 2306.5",
+    "Sold as a set of 4"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "EMAX ECO II 2306 2400KV Brushless Motor",
+      "why": "On the curated parts list for a 5\" Freestyle 4S build. 4.8★ from 8 ratings.",
+      "listing": {
+        "id": "amazon-B0CBP1HG8D",
+        "providerId": "amazon",
+        "title": "Emax 4Pcs FPV brushless Motor ECO II 2306 2400KV 3-4S for RC FPV Racing RC Drone …",
+        "imageUrl": "https://m.media-amazon.com/images/I/51R3ndSLKYL._AC_UL320_.jpg",
+        "price": {
+          "amount": 65.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0CBP1HG8D",
+        "rating": 4.8,
+        "ratingsCount": 8,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Emax 4Pcs FPV brushless Motor ECO II 2306 2400KV 3-4S for RC FPV Racing RC Drone …",
+          "cellCounts": [
+            "4S"
+          ],
+          "kv": 2400,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.805Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "iFlight XING-E Pro 2207 2450KV Brushless Motor",
+      "why": "On the curated parts list for a 5\" Freestyle 4S build. 5★ from 3 ratings.",
+      "listing": {
+        "id": "amazon-B0G4VFNTRS",
+        "providerId": "amazon",
+        "title": "iFlight 4pcs XING-E Pro 2207 2750KV Brushless Motor 4S for FPV Racing Drone Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/71rsdRE7B9L._AC_UL320_.jpg",
+        "price": {
+          "amount": 70.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0G4VFNTRS",
+        "rating": 5,
+        "ratingsCount": 3,
+        "seller": {
+          "name": "iFlight",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "iFlight 4pcs XING-E Pro 2207 2750KV Brushless Motor 4S for FPV Racing Drone Quadcopter",
+          "cellCounts": [
+            "4S"
+          ],
+          "kv": 2750,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.804Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "4PCS iFlight XING-E Pro 2306 2450KV Brushless",
+      "why": "5★ from 1 ratings. Motor KV: 2450KV, inside 2400–2750KV for 4S · Stator: 2306, normal for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B0G4V66LKT",
+        "providerId": "amazon",
+        "title": "4PCS iFlight XING-E Pro 2306 2450KV Brushless Motor 4S FPV Motor 5mm Shaft",
+        "imageUrl": "https://m.media-amazon.com/images/I/619hdF19TJL._AC_UL320_.jpg",
+        "price": {
+          "amount": 72.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0G4V66LKT",
+        "rating": 5,
+        "ratingsCount": 1,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "4PCS iFlight XING-E Pro 2306 2450KV Brushless Motor 4S FPV Motor 5mm Shaft",
+          "cellCounts": [
+            "4S"
+          ],
+          "kv": 2450,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.593Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "iFlight XING-E ECO 2207 Brushless Motors for",
+      "why": "5★ from 1 ratings. Motor KV: 2450KV, inside 2400–2750KV for 4S · Stator: 2207, normal for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B07VD6M1MR",
+        "providerId": "amazon",
+        "title": "iFlight XING-E ECO 2207 Brushless Motors for DIY FPV Racing Drone Quadcopter RC Hobby Models 4 Pcs (2450KV)",
+        "imageUrl": "https://m.media-amazon.com/images/I/61YW1I7xuhL._AC_UL320_.jpg",
+        "price": {
+          "amount": 88.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07VD6M1MR",
+        "rating": 5,
+        "ratingsCount": 1,
+        "seller": {
+          "name": "iFlight",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "iFlight XING-E ECO 2207 Brushless Motors for DIY FPV Racing Drone Quadcopter RC Hobby Models 4 Pcs (2450KV)",
+          "kv": 2450,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.593Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:45.820Z",
+  "model": "curated parts list + saved listings",
+  "source": "cache"
+}

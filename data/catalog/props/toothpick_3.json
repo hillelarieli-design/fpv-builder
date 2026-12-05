@@ -1,0 +1,166 @@
+{
+  "category": "props",
+  "key": "toothpick_3",
+  "requirements": [
+    "Airframe: 3\" Toothpick",
+    "Propeller size: up to 3\" — tri-blade",
+    "Motor shaft / prop bore: 1.5mm"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "Gemfan Hurricane 3016 3-Blade Propellers",
+      "why": "On the curated parts list for a 3\" Toothpick 4S build. 4.7★ from 19 ratings.",
+      "listing": {
+        "id": "amazon-B0DZPBVDD8",
+        "providerId": "amazon",
+        "title": "16pcs GEMFAN 3016 3-Blade 3inch Propeller Props 1.5mm Hole for 1108-1308 Brushless Motors, FPV Racing Drone, Toothpick Quadcopters",
+        "imageUrl": "https://m.media-amazon.com/images/I/514rjUT2IBL._AC_UL320_.jpg",
+        "price": {
+          "amount": 12.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0DZPBVDD8",
+        "rating": 4.7,
+        "ratingsCount": 19,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "16pcs GEMFAN 3016 3-Blade 3inch Propeller Props 1.5mm Hole for 1108-1308 Brushless Motors, FPV Racing Drone, Toothpick Quadcopters",
+          "frameSizeClass": "toothpick_3",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.808Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "Gemfan 3052 3-Blade Propellers",
+      "why": "On the curated parts list for a 3\" Toothpick 4S build. 4.7★ from 15 ratings.",
+      "listing": {
+        "id": "amazon-B09B1BSSVX",
+        "providerId": "amazon",
+        "title": "Gemfan Flash 3052 3-Inch 3-Blade PC FPV Props, 8CW + 8CCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/61xZxrdZsLL._AC_UL320_.jpg",
+        "price": {
+          "amount": 17.95,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B09B1BSSVX",
+        "rating": 4.7,
+        "ratingsCount": 15,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Gemfan Flash 3052 3-Inch 3-Blade PC FPV Props, 8CW + 8CCW",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.808Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "12Pcs Gemfan Hurricane 3020 3-Blade PC Propeller",
+      "why": "Best rated of the parts that fit — 4.9★ from 17 ratings. Propeller size: 3\" — fits a 3\" Toothpick (max 3\")",
+      "listing": {
+        "id": "amazon-B0FBHPM4WV",
+        "providerId": "amazon",
+        "title": "12Pcs Gemfan Hurricane 3020 3-Blade PC Propeller 3 Holes Props 1.5mm for RC FPV Racing Freestyle 3inch Toothpick Cinewhoop",
+        "imageUrl": "https://m.media-amazon.com/images/I/519VElyfeUL._AC_UL320_.jpg",
+        "price": {
+          "amount": 12.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FBHPM4WV",
+        "rating": 4.9,
+        "ratingsCount": 17,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "12Pcs Gemfan Hurricane 3020 3-Blade PC Propeller 3 Holes Props 1.5mm for RC FPV Racing Freestyle 3inch Toothpick Cinewhoop",
+          "frameSizeClass": "cinewhoop",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.592Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "Gemfan Hurricane 3016 3-Inch 3-Blade PC FPV",
+      "why": "4.7★ from 12 ratings. Propeller size: 3\" — fits a 3\" Toothpick (max 3\")",
+      "listing": {
+        "id": "amazon-B09NPBJCJX",
+        "providerId": "amazon",
+        "title": "Gemfan Hurricane 3016 3-Inch 3-Blade PC FPV Drone Propellers, 8CW + 8CCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/61jDxw4D1AL._AC_UL320_.jpg",
+        "price": {
+          "amount": 12.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B09NPBJCJX",
+        "rating": 4.7,
+        "ratingsCount": 12,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Gemfan Hurricane 3016 3-Inch 3-Blade PC FPV Drone Propellers, 8CW + 8CCW",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.593Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "Gemfan Hurricane 3020 3-Blade Props 3 Holes",
+      "why": "3.9★ from 14 ratings. Propeller size: 3\" — fits a 3\" Toothpick (max 3\")",
+      "listing": {
+        "id": "amazon-B09KTXCYDM",
+        "providerId": "amazon",
+        "title": "Gemfan Hurricane 3020 3-Blade Props 3 Holes for Brushless Motor RC Drone FPV Racing Toothpick 24pcs 12CW 12CCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/61U9jyx1eeL._AC_UL320_.jpg",
+        "price": {
+          "amount": 21.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B09KTXCYDM",
+        "rating": 3.9,
+        "ratingsCount": 14,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Gemfan Hurricane 3020 3-Blade Props 3 Holes for Brushless Motor RC Drone FPV Racing Toothpick 24pcs 12CW 12CCW",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.593Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:45.820Z",
+  "model": "curated parts list + saved listings",
+  "source": "cache"
+}

@@ -1,0 +1,188 @@
+{
+  "category": "motor",
+  "key": "freestyle_5_6S",
+  "requirements": [
+    "Frame Class: 5\" Freestyle quadcopter",
+    "Voltage / Cell Count: 6S LiPo (1700–1950KV)",
+    "Stator Size: 2207, 2207.5, or 2306 class",
+    "Mounting Pattern: Standard 16x16mm M3",
+    "Shaft Diameter: 5mm propeller shaft",
+    "Quantity: Set of 4 motors"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "iFlight XING-E Pro 2207 1800KV Brushless Motor",
+      "why": "On the curated parts list for a 5\" Freestyle 6S build. 4.9★ from 14 ratings.",
+      "listing": {
+        "id": "amazon-B0FS12G8LT",
+        "providerId": "amazon",
+        "title": "4pcs iFlight XING-E Pro 2207 1800KV Brushless Motor 6S for FPV Racing Drone Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/71V5841t96L._AC_UL320_.jpg",
+        "price": {
+          "amount": 70.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FS12G8LT",
+        "rating": 4.9,
+        "ratingsCount": 14,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "4pcs iFlight XING-E Pro 2207 1800KV Brushless Motor 6S for FPV Racing Drone Quadcopter",
+          "cellCounts": [
+            "6S"
+          ],
+          "kv": 1800,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.800Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "iFlight XING2 2207 1855KV Unibell Brushless Motor",
+      "why": "On the curated parts list for a 5\" Freestyle 6S build. 5★ from 7 ratings.",
+      "listing": {
+        "id": "amazon-B0FXLZJF17",
+        "providerId": "amazon",
+        "title": "iFlight 4pcs XING2 2207 FPV Brushless Motor 1855KV 6S for FPV Racing Drone",
+        "imageUrl": "https://m.media-amazon.com/images/I/71AFPIJcXpL._AC_UL320_.jpg",
+        "price": {
+          "amount": 96.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FXLZJF17",
+        "rating": 5,
+        "ratingsCount": 7,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "iFlight 4pcs XING2 2207 FPV Brushless Motor 1855KV 6S for FPV Racing Drone",
+          "cellCounts": [
+            "6S"
+          ],
+          "kv": 1855,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:45.800Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "Axisflying 4pcs AE2207 V2 2207 1860KV 6S",
+      "why": "Best rated of the parts that fit — 4.8★ from 29 ratings. Motor KV: 1860KV, inside 1700–1950KV for 6S · Stator: 2207, normal for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B0BW96C6LX",
+        "providerId": "amazon",
+        "title": "Axisflying 4pcs AE2207 V2 2207 1860KV 6S FPV Brushless Motor with 5mm Shaft for FPV Racing Drone Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/6191bdPdu3L._AC_UL320_.jpg",
+        "price": {
+          "amount": 71.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0BW96C6LX",
+        "rating": 4.8,
+        "ratingsCount": 29,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Axisflying 4pcs AE2207 V2 2207 1860KV 6S FPV Brushless Motor with 5mm Shaft for FPV Racing Drone Quadcopter",
+          "cellCounts": [
+            "6S"
+          ],
+          "kv": 1860,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.586Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "XING2 2207 1855KV 3-6S / 2755KV 3-5S",
+      "why": "4.9★ from 14 ratings. Motor KV: 1855KV, inside 1700–1950KV for 6S · Stator: 2207, normal for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B0DG8QN6KY",
+        "providerId": "amazon",
+        "title": "XING2 2207 1855KV 3-6S / 2755KV 3-5S Brushless FPV Motor for IFlight with 5mm Titanium Alloy Shaft for 5.1inch Propeller RC FPV Drones (4pcs 2207 1855kv)",
+        "imageUrl": "https://m.media-amazon.com/images/I/61xU19bdDmL._AC_UL320_.jpg",
+        "price": {
+          "amount": 77.3,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0DG8QN6KY",
+        "rating": 4.9,
+        "ratingsCount": 14,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "XING2 2207 1855KV 3-6S / 2755KV 3-5S Brushless FPV Motor for IFlight with 5mm Titanium Alloy Shaft for 5.1inch Propeller RC FPV Drones (4pcs 2207 1855kv)",
+          "cellCounts": [
+            "6S"
+          ],
+          "kv": 1855,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.593Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "SPARKHOBBY XSPEED 2207.5 2207 1700KV 1900KV 2450kv",
+      "why": "4.6★ from 7 ratings. Motor KV: 1700KV, inside 1700–1950KV for 6S · Stator: 2207.5, normal for a 5\" Freestyle",
+      "listing": {
+        "id": "amazon-B0DKJJ7F7F",
+        "providerId": "amazon",
+        "title": "SPARKHOBBY XSPEED 2207.5 2207 1700KV 1900KV 2450kv 4~6S Lipo FPV Brushless Motor for 5inch Propeller GF51466 Quadcopter Drones (4PCS 2207.5 2450KV)",
+        "imageUrl": "https://m.media-amazon.com/images/I/61eA4ImLIFL._AC_UL320_.jpg",
+        "price": {
+          "amount": 38.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0DKJJ7F7F",
+        "rating": 4.6,
+        "ratingsCount": 7,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "SPARKHOBBY XSPEED 2207.5 2207 1700KV 1900KV 2450kv 4~6S Lipo FPV Brushless Motor for 5inch Propeller GF51466 Quadcopter Drones (4PCS 2207.5 2450KV)",
+          "cellCounts": [
+            "6S"
+          ],
+          "kv": 1700,
+          "frameSizeClass": "freestyle_5",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.586Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-10-01T08:44:04.956Z",
+  "model": "gemini-3.8-flash",
+  "source": "cache"
+}

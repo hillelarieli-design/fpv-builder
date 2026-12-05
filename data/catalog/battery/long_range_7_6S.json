@@ -1,0 +1,180 @@
+{
+  "category": "battery",
+  "key": "long_range_7_6S",
+  "requirements": [
+    "Airframe: 7\" Long Range",
+    "Battery: 6S",
+    "Pack: 6S, sized for a 7\" Long Range"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "Zeee 6S Lipo Battery 6000mAh 22.2V 100C",
+      "why": "Best rated of the parts that fit — 4.6★ from 394 ratings. Pack: 6S, matching the build · Capacity: 6000mAh, carryable by a 7\" Long Range",
+      "listing": {
+        "id": "amazon-B088RFVCDF",
+        "providerId": "amazon",
+        "title": "Zeee 6S Lipo Battery 6000mAh 22.2V 100C with EC5 Connector (2 Packs) | Soft Pack RC Battery for RC Car Truck RC Airplane Helicopter Quadcopter Boat",
+        "imageUrl": "https://m.media-amazon.com/images/I/81JDuUDdfSL._AC_UL320_.jpg",
+        "price": {
+          "amount": 175.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B088RFVCDF",
+        "rating": 4.6,
+        "ratingsCount": 394,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Zeee 6S Lipo Battery 6000mAh 22.2V 100C with EC5 Connector (2 Packs) | Soft Pack RC Battery for RC Car Truck RC Airplane Helicopter Quadcopter Boat",
+          "cellCounts": [
+            "6S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.580Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "1600 mah 6s Lipo Battery 150C 22.2V",
+      "why": "4.8★ from 25 ratings. Pack: 6S, matching the build · Capacity: 1600mAh, carryable by a 7\" Long Range",
+      "listing": {
+        "id": "amazon-B0GJYYNPV3",
+        "providerId": "amazon",
+        "title": "1600 mah 6s Lipo Battery 150C 22.2V Lipo Battery with XT60 Connector | 6s Lipo Battery for RC FPV Racing Drone Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/71jP5MXIQTL._AC_UL320_.jpg",
+        "price": {
+          "amount": 32.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0GJYYNPV3",
+        "rating": 4.8,
+        "ratingsCount": 25,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "1600 mah 6s Lipo Battery 150C 22.2V Lipo Battery with XT60 Connector | 6s Lipo Battery for RC FPV Racing Drone Quadcopter",
+          "cellCounts": [
+            "6S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.580Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "CNHL 2200mAh 6S Lipo Battery 22.2V 70C",
+      "why": "4.8★ from 19 ratings. Pack: 6S, matching the build · Capacity: 2200mAh, carryable by a 7\" Long Range",
+      "listing": {
+        "id": "amazon-B0C7ZQ4VMR",
+        "providerId": "amazon",
+        "title": "CNHL 2200mAh 6S Lipo Battery 22.2V 70C with XT60 Plug (2 Packs) | Delivers extended flight time and steady power for long-range, cinematic 5-7 inch FPV drones, helis, and 64mm EDF jets.",
+        "imageUrl": "https://m.media-amazon.com/images/I/61t+C5hwO2L._AC_UL320_.jpg",
+        "price": {
+          "amount": 78.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0C7ZQ4VMR",
+        "rating": 4.8,
+        "ratingsCount": 19,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "CNHL 2200mAh 6S Lipo Battery 22.2V 70C with XT60 Plug (2 Packs) | Delivers extended flight time and steady power for long-range, cinematic 5-7 inch FPV drones, helis, and 64mm EDF jets.",
+          "cellCounts": [
+            "6S"
+          ],
+          "frameSizeClass": "long_range_7",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.580Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "Zeee 22.2V 100C 6000mAh 6S Lipo Battery",
+      "why": "4.5★ from 556 ratings. Pack: 6S, matching the build · Capacity: 6000mAh, carryable by a 7\" Long Range",
+      "listing": {
+        "id": "amazon-B07ZV5DDWQ",
+        "providerId": "amazon",
+        "title": "Zeee 22.2V 100C 6000mAh 6S Lipo Battery with EC5 Connector | RC Battery for RC Car Truck RC Airplane Helicopter Quadcopter Boat",
+        "imageUrl": "https://m.media-amazon.com/images/I/717kLmTXO5L._AC_UL320_.jpg",
+        "price": {
+          "amount": 88.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07ZV5DDWQ",
+        "rating": 4.5,
+        "ratingsCount": 556,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Zeee 22.2V 100C 6000mAh 6S Lipo Battery with EC5 Connector | RC Battery for RC Car Truck RC Airplane Helicopter Quadcopter Boat",
+          "cellCounts": [
+            "6S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.580Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "OVONIC 6S Lipo Battery 100C 1300mAh 22.2V",
+      "why": "4.5★ from 349 ratings. Pack: 6S, matching the build · Capacity: 1300mAh, carryable by a 7\" Long Range",
+      "listing": {
+        "id": "amazon-B07JPB4BCD",
+        "providerId": "amazon",
+        "title": "OVONIC 6S Lipo Battery 100C 1300mAh 22.2V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/61e0Wu-TgrL._AC_UL320_.jpg",
+        "price": {
+          "amount": 30.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07JPB4BCD",
+        "rating": 4.5,
+        "ratingsCount": 349,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "OVONIC 6S Lipo Battery 100C 1300mAh 22.2V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter",
+          "cellCounts": [
+            "6S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.580Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

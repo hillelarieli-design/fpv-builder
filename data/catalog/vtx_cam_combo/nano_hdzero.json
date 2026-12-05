@@ -1,0 +1,45 @@
+{
+  "category": "vtx_cam_combo",
+  "key": "nano_hdzero",
+  "requirements": [
+    "Camera size: nano_14mm",
+    "Video: HDZERO digital",
+    "Air unit bay: nano-class"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "HDZero Freestyle VTX with Antenna",
+      "why": "Best rated of the parts that fit — 5★ from 2 ratings. Video: HDZERO digital · Bay: nano-class",
+      "listing": {
+        "id": "amazon-B0CCNH34GZ",
+        "providerId": "amazon",
+        "title": "HDZero Freestyle VTX with Antenna",
+        "imageUrl": "https://m.media-amazon.com/images/I/41pHYPI-VRL._AC_UL320_.jpg",
+        "price": {
+          "amount": 114.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0CCNH34GZ",
+        "rating": 5,
+        "ratingsCount": 2,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "HDZero Freestyle VTX with Antenna",
+          "goggleEcosystem": "hdzero",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.577Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

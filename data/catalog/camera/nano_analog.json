@@ -1,0 +1,167 @@
+{
+  "category": "camera",
+  "key": "nano_analog",
+  "requirements": [
+    "Camera size: nano_14mm",
+    "Video: analog",
+    "Air unit bay: nano-class"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "FPV Camera Ratel 2",
+      "why": "Best rated of the parts that fit — 4.7★ from 35 ratings. Video: analog",
+      "listing": {
+        "id": "amazon-B08ZHLW84T",
+        "providerId": "amazon",
+        "title": "FPV Camera Ratel 2, 1/1.8inch Starlight Sensor Camera 1200TVL with FOV 165°Bigger PAL NTSC Switchable for FPV Racing Drone",
+        "imageUrl": "https://m.media-amazon.com/images/I/6171I+TCi+L._AC_UL320_.jpg",
+        "price": {
+          "amount": 29.39,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B08ZHLW84T",
+        "rating": 4.7,
+        "ratingsCount": 35,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "FPV Camera Ratel 2, 1/1.8inch Starlight Sensor Camera 1200TVL with FOV 165°Bigger PAL NTSC Switchable for FPV Racing Drone",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.576Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "SoloGood Caddx Ant FPV Camera 1200TVL Global",
+      "why": "4.5★ from 177 ratings. Video: analog · Camera size: nano 14mm, fits a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B09SL2TRYF",
+        "providerId": "amazon",
+        "title": "SoloGood Caddx Ant FPV Camera 1200TVL Global WDR OSD 1.8mm Nano FPV Camera 16:9 NTSC PAL for RC FPV Cinewhoop Tinywhoop Drone",
+        "imageUrl": "https://m.media-amazon.com/images/I/51rDxaiq1kL._AC_UL320_.jpg",
+        "price": {
+          "amount": 19.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B09SL2TRYF",
+        "rating": 4.5,
+        "ratingsCount": 177,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "SoloGood Caddx Ant FPV Camera 1200TVL Global WDR OSD 1.8mm Nano FPV Camera 16:9 NTSC PAL for RC FPV Cinewhoop Tinywhoop Drone",
+          "frameSizeClass": "cinewhoop",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.576Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "RunCam Racer Nano 4 FPV Camera",
+      "why": "4.7★ from 19 ratings. Video: analog · Camera size: nano 14mm, fits a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B0C9ZY83XX",
+        "providerId": "amazon",
+        "title": "RunCam Racer Nano 4 FPV Camera - Waterproof 1200TVL All-Weather Racing Camera for FPV Racing Drone",
+        "imageUrl": "https://m.media-amazon.com/images/I/61B85AJ2NVL._AC_UL320_.jpg",
+        "price": {
+          "amount": 49.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0C9ZY83XX",
+        "rating": 4.7,
+        "ratingsCount": 19,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "RunCam Racer Nano 4 FPV Camera - Waterproof 1200TVL All-Weather Racing Camera for FPV Racing Drone",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.577Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "MEIVIFPV FPV Camera Caddx Ant 1200TVL 4:3",
+      "why": "4.5★ from 48 ratings. Video: analog",
+      "listing": {
+        "id": "amazon-B0F4YV8PKW",
+        "providerId": "amazon",
+        "title": "MEIVIFPV FPV Camera Caddx Ant 1200TVL 4:3 Analog Camera NTSC/PAL 1.8mm Lens | FOV165° Global WDR OSD for RC FPV Cinewhoop Tinywhoop Drone (Silver)",
+        "imageUrl": "https://m.media-amazon.com/images/I/51b9z3VECKL._AC_UL320_.jpg",
+        "price": {
+          "amount": 19.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0F4YV8PKW",
+        "rating": 4.5,
+        "ratingsCount": 48,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "MEIVIFPV FPV Camera Caddx Ant 1200TVL 4:3 Analog Camera NTSC/PAL 1.8mm Lens | FOV165° Global WDR OSD for RC FPV Cinewhoop Tinywhoop Drone (Silver)",
+          "frameSizeClass": "cinewhoop",
+          "goggleEcosystem": "analog",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.576Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "RunCam Split 4 V3 4K FPV Camera",
+      "why": "4.5★ from 36 ratings. Video: analog · Camera size: nano 14mm, fits a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B08BWWXK49",
+        "providerId": "amazon",
+        "title": "RunCam Split 4 V3 4K FPV Camera with FOV 140° Low Latency, DC 5-20V Nano HD Recording 16:9/4:3 NTSC/PAL Switchable Version for FPV Drone, Black",
+        "imageUrl": "https://m.media-amazon.com/images/I/51wWQ6CFMVL._AC_UL320_.jpg",
+        "price": {
+          "amount": 129.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B08BWWXK49",
+        "rating": 4.5,
+        "ratingsCount": 36,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "RunCam Split 4 V3 4K FPV Camera with FOV 140° Low Latency, DC 5-20V Nano HD Recording 16:9/4:3 NTSC/PAL Switchable Version for FPV Drone, Black",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.577Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

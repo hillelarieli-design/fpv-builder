@@ -1,0 +1,130 @@
+[
+  {
+    "id": "props-gemfan-31mm",
+    "title": "Gemfan 31mm Durable Whoop Propellers (2mm Shaft, 8 Pairs)",
+    "brand": "Gemfan",
+    "priceUsd": 4.99,
+    "specs": {
+      "frameSizeClass": "whoop",
+      "shaftDiameterMm": 0.8,
+      "propSizeInch": 1.2
+    },
+    "rating": 4.6,
+    "orderCount": 3900,
+    "sellerName": "Gemfan Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "props-hqprop-40mm",
+    "title": "HQProp 40mm Whoop Propellers (1mm Shaft, 8 Pairs)",
+    "brand": "HQProp",
+    "priceUsd": 5.99,
+    "specs": {
+      "frameSizeClass": "whoop",
+      "shaftDiameterMm": 1,
+      "propSizeInch": 1.6
+    },
+    "rating": 4.5,
+    "orderCount": 2100,
+    "sellerName": "HQProp Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "props-gemfan-3in",
+    "title": "Gemfan Hurricane 3\" Toothpick Propellers (1.5mm Shaft, 8 Pairs)",
+    "brand": "Gemfan",
+    "priceUsd": 6.99,
+    "specs": {
+      "frameSizeClass": "toothpick_3",
+      "shaftDiameterMm": 1.5,
+      "propSizeInch": 3
+    },
+    "rating": 4.7,
+    "orderCount": 1800,
+    "sellerName": "Gemfan Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "props-hqprop-5in",
+    "title": "HQProp DP5X4.3 5\" Freestyle Propellers (1.5mm Shaft, 8 Pairs)",
+    "brand": "HQProp",
+    "priceUsd": 8.99,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "propSizeInch": 5
+    },
+    "rating": 4.8,
+    "orderCount": 3200,
+    "sellerName": "HQProp Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "props-gemfan-5in",
+    "title": "Gemfan Hurricane 5136 5\" Freestyle Propellers (1.5mm Shaft, 8 Pairs)",
+    "brand": "Gemfan",
+    "priceUsd": 9.5,
+    "specs": {
+      "frameSizeClass": "freestyle_5",
+      "shaftDiameterMm": 1.5,
+      "propSizeInch": 5
+    },
+    "rating": 4.8,
+    "orderCount": 4600,
+    "sellerName": "Gemfan Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "props-tmotor-7in",
+    "title": "T-Motor 7\" Long Range Propellers (2mm Shaft, 8 Pairs)",
+    "brand": "T-Motor",
+    "priceUsd": 12.99,
+    "specs": {
+      "frameSizeClass": "long_range_7",
+      "shaftDiameterMm": 2,
+      "propSizeInch": 7
+    },
+    "rating": 4.6,
+    "orderCount": 620,
+    "sellerName": "T-Motor Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "props-hqprop-7in",
+    "title": "HQProp 7x4x3 Long Range Propellers (2mm Shaft, 8 Pairs)",
+    "brand": "HQProp",
+    "priceUsd": 13.99,
+    "specs": {
+      "frameSizeClass": "long_range_7",
+      "shaftDiameterMm": 2,
+      "propSizeInch": 7
+    },
+    "rating": 4.5,
+    "orderCount": 410,
+    "sellerName": "HQProp Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  },
+  {
+    "id": "props-gemfan-cinewhoop",
+    "title": "Gemfan Cinewhoop-Only 3\" Ducted Propellers (1.5mm Shaft, 8 Pairs)",
+    "brand": "Gemfan",
+    "priceUsd": 8.5,
+    "specs": {
+      "frameSizeClass": "cinewhoop",
+      "shaftDiameterMm": 1.5,
+      "propSizeInch": 3
+    },
+    "rating": 4.7,
+    "orderCount": 1500,
+    "sellerName": "Gemfan Official Store",
+    "sellerVerified": true,
+    "inStock": true
+  }
+]

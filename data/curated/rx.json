@@ -1,0 +1,9 @@
+[
+  { "id": "rx-happymodel-ep2", "title": "Happymodel EP2 ExpressLRS 2.4GHz Nano Receiver", "brand": "Happymodel", "priceUsd": 14.99, "specs": { "protocol": "elrs_2_4" }, "rating": 4.7, "orderCount": 3400, "sellerName": "Happymodel Official Store", "sellerVerified": true, "inStock": true },
+  { "id": "rx-betafpv-elrs-micro", "title": "BetaFPV ExpressLRS 2.4GHz Micro Receiver", "brand": "BetaFPV", "priceUsd": 12.99, "specs": { "protocol": "elrs_2_4" }, "rating": 4.8, "orderCount": 4100, "sellerName": "BetaFPV Official Store", "sellerVerified": true, "inStock": true },
+  { "id": "rx-happymodel-elrs-900", "title": "Happymodel ExpressLRS 915MHz Long Range Receiver", "brand": "Happymodel", "priceUsd": 18.99, "specs": { "protocol": "elrs_900" }, "rating": 4.7, "orderCount": 1500, "sellerName": "Happymodel Official Store", "sellerVerified": true, "inStock": true },
+  { "id": "rx-tbs-crossfire-nano", "title": "TBS Crossfire Nano RX", "brand": "Team BlackSheep", "priceUsd": 29.95, "specs": { "protocol": "crossfire" }, "rating": 4.8, "orderCount": 2100, "sellerName": "TBS Official Store", "sellerVerified": true, "inStock": true },
+  { "id": "rx-tbs-crossfire-nano-se", "title": "TBS Crossfire Nano SE RX", "brand": "Team BlackSheep", "priceUsd": 34.95, "specs": { "protocol": "crossfire" }, "rating": 4.7, "orderCount": 900, "sellerName": "TBS Official Store", "sellerVerified": true, "inStock": true },
+  { "id": "rx-frsky-r-xsr", "title": "FrSky R-XSR D16 Receiver", "brand": "FrSky", "priceUsd": 16.99, "specs": { "protocol": "frsky_d16" }, "rating": 4.5, "orderCount": 1300, "sellerName": "FrSky Official Store", "sellerVerified": true, "inStock": true },
+  { "id": "rx-flysky-fs-a8s", "title": "FlySky FS-A8S AFHDS 2A Receiver", "brand": "FlySky", "priceUsd": 11.99, "specs": { "protocol": "flysky_afhds" }, "rating": 4.4, "orderCount": 2200, "sellerName": "FlySky Official Store", "sellerVerified": true, "inStock": true }
+]

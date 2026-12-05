@@ -1,0 +1,171 @@
+{
+  "category": "rx",
+  "key": "elrs_2_4",
+  "requirements": [
+    "Protocol: ExpressLRS 2.4GHz",
+    "Input Voltage: 4.5V - 5.5V from FC 5V pad",
+    "Interface: Serial CRSF protocol via standard UART (TX/RX)",
+    "Form Factor: Nano / Micro size suitable for FPV quadcopters",
+    "Antenna: 2.4GHz U.FL / IPEX1 dipole antenna"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "RadioMaster RP3 ELRS Receiver 2.4GHz ExpressLRS Nano",
+      "why": "Best rated of the parts that fit — 4.8★ from 157 ratings. Radio protocol: elrs 2 4",
+      "listing": {
+        "id": "amazon-B0BGBKG635",
+        "providerId": "amazon",
+        "title": "RadioMaster RP3 ELRS Receiver 2.4GHz ExpressLRS Nano Receiver FPV RX Module Receiver Long Range Low Latency for FPV Micro Drone Racing Drone Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/41pKwbcyzWL._AC_UL320_.jpg",
+        "price": {
+          "amount": 24.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0BGBKG635",
+        "rating": 4.8,
+        "ratingsCount": 157,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "RadioMaster RP3 ELRS Receiver 2.4GHz ExpressLRS Nano Receiver FPV RX Module Receiver Long Range Low Latency for FPV Micro Drone Racing Drone Quadcopter",
+          "protocol": "elrs_2_4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.580Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "RadioMaster 2.4GHz RP1 ELRS FPV Receiver ExpressLRS",
+      "why": "4.7★ from 190 ratings. Radio protocol: elrs 2 4",
+      "listing": {
+        "id": "amazon-B0BZY2M4BS",
+        "providerId": "amazon",
+        "title": "RadioMaster 2.4GHz RP1 ELRS FPV Receiver ExpressLRS Nano Receiver Come with 65mm UFL T Antenna for TX16S TX12 Zorro ELRS RC Transmitter",
+        "imageUrl": "https://m.media-amazon.com/images/I/41HL+w6G9TL._AC_UL320_.jpg",
+        "price": {
+          "amount": 22.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0BZY2M4BS",
+        "rating": 4.7,
+        "ratingsCount": 190,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "RadioMaster 2.4GHz RP1 ELRS FPV Receiver ExpressLRS Nano Receiver Come with 65mm UFL T Antenna for TX16S TX12 Zorro ELRS RC Transmitter",
+          "protocol": "elrs_2_4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.579Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "MATEK Mateksys ExpressLRS ELRS 2.4GHz ELRS-R24-D Nano",
+      "why": "4.6★ from 47 ratings. Radio protocol: elrs 2 4",
+      "listing": {
+        "id": "amazon-B0B1PX4N63",
+        "providerId": "amazon",
+        "title": "MATEK Mateksys ExpressLRS ELRS 2.4GHz ELRS-R24-D Nano Receiver for RC FPV Micro Mini Freestyle Long Range Racing Drones",
+        "imageUrl": "https://m.media-amazon.com/images/I/41yD4K0NRtL._AC_UL320_.jpg",
+        "price": {
+          "amount": 29.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0B1PX4N63",
+        "rating": 4.6,
+        "ratingsCount": 47,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "MATEK Mateksys ExpressLRS ELRS 2.4GHz ELRS-R24-D Nano Receiver for RC FPV Micro Mini Freestyle Long Range Racing Drones",
+          "protocol": "elrs_2_4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.588Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "Happymodel ELRS PP 2.4GHz RX SX1280 EXPRESSLRS",
+      "why": "4.5★ from 92 ratings. Radio protocol: elrs 2 4",
+      "listing": {
+        "id": "amazon-B092J2QJ8S",
+        "providerId": "amazon",
+        "title": "Happymodel ELRS PP 2.4GHz RX SX1280 EXPRESSLRS Nano Long Range Receiver (EP1 RX)",
+        "imageUrl": "https://m.media-amazon.com/images/I/418ScU6FNFL._AC_UL320_.jpg",
+        "price": {
+          "amount": 25.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B092J2QJ8S",
+        "rating": 4.5,
+        "ratingsCount": 92,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Happymodel ELRS PP 2.4GHz RX SX1280 EXPRESSLRS Nano Long Range Receiver (EP1 RX)",
+          "protocol": "elrs_2_4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.580Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "RADIOMASTER XR1 Dual-Band ExpressLRS Receiver",
+      "why": "4.9★ from 10 ratings. Radio protocol: elrs 2 4",
+      "listing": {
+        "id": "amazon-B0F1KFLJDQ",
+        "providerId": "amazon",
+        "title": "RADIOMASTER XR1 Dual-Band ExpressLRS Receiver (Dual-Band Antenna)",
+        "imageUrl": "https://m.media-amazon.com/images/I/41JMXZE7CjL._AC_UL320_.jpg",
+        "price": {
+          "amount": 17.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0F1KFLJDQ",
+        "rating": 4.9,
+        "ratingsCount": 10,
+        "seller": {
+          "name": "RADIOMASTER",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "RADIOMASTER XR1 Dual-Band ExpressLRS Receiver (Dual-Band Antenna)",
+          "protocol": "elrs_2_4",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.588Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-10-01T08:51:20.222Z",
+  "model": "gemini-3.6-flash",
+  "source": "cache"
+}

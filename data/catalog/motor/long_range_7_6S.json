@@ -1,0 +1,119 @@
+{
+  "category": "motor",
+  "key": "long_range_7_6S",
+  "requirements": [
+    "Airframe: 7\" Long Range",
+    "Battery: 6S",
+    "Motor KV: 1100–1700KV for 6S",
+    "Motor stator sizes: 2806, 2806.5, 2807, 2808, 2812",
+    "Sold as a set of 4"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "DYS 4pcs X2807 1300KV 1700KV FPV Brushless",
+      "why": "Best rated of the parts that fit — 4.8★ from 6 ratings. Motor KV: 1300KV, inside 1100–1700KV for 6S",
+      "listing": {
+        "id": "amazon-B0G3DZHBKP",
+        "providerId": "amazon",
+        "title": "DYS 4pcs X2807 1300KV 1700KV FPV Brushless Motor,6S Drone Motor for 7,8Inch FPV Drone Frame Racing Quadcopter Motor Multirotor Drone Motors (X2807 1300KV 4PCS)",
+        "imageUrl": "https://m.media-amazon.com/images/I/61Cl7ghM34L._AC_UL320_.jpg",
+        "price": {
+          "amount": 56.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0G3DZHBKP",
+        "rating": 4.8,
+        "ratingsCount": 6,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "DYS 4pcs X2807 1300KV 1700KV FPV Brushless Motor,6S Drone Motor for 7,8Inch FPV Drone Frame Racing Quadcopter Motor Multirotor Drone Motors (X2807 1300KV 4PCS)",
+          "cellCounts": [
+            "6S"
+          ],
+          "kv": 1300,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.586Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "4PCS 2807 2806.5 Brushless Motor 1300KV RC",
+      "why": "4.1★ from 9 ratings. Motor KV: 1300KV, inside 1100–1700KV for 6S · Stator: 2807, normal for a 7\" Long Range",
+      "listing": {
+        "id": "amazon-B0D3X8GVQ9",
+        "providerId": "amazon",
+        "title": "4PCS 2807 2806.5 Brushless Motor 1300KV RC Electric Motors 6S Drone Motor for APEX Mark4 Mark5 XL5 7/8/10inch FPV Drone Frame Racing Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/71Hff5EJUbL._AC_UL320_.jpg",
+        "price": {
+          "amount": 65.5,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0D3X8GVQ9",
+        "rating": 4.1,
+        "ratingsCount": 9,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "4PCS 2807 2806.5 Brushless Motor 1300KV RC Electric Motors 6S Drone Motor for APEX Mark4 Mark5 XL5 7/8/10inch FPV Drone Frame Racing Quadcopter",
+          "cellCounts": [
+            "6S"
+          ],
+          "kv": 1300,
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.586Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "2807 1300KV Brushless Motor for FPV Drone",
+      "why": "4★ from 2 ratings. Motor KV: 1300KV, inside 1100–1700KV for 6S · Stator: 2807, normal for a 7\" Long Range",
+      "listing": {
+        "id": "amazon-B0FCSCKB62",
+        "providerId": "amazon",
+        "title": "2807 1300KV Brushless Motor for FPV Drone CW Thread High Speed Racing Motor for 7inch Frames Compatible with 3-6S LiPo for Quadcopter Freestyle Long Range (4PCS)",
+        "imageUrl": "https://m.media-amazon.com/images/I/61Qh79FNQfL._AC_UL320_.jpg",
+        "price": {
+          "amount": 58.66,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FCSCKB62",
+        "rating": 4,
+        "ratingsCount": 2,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "2807 1300KV Brushless Motor for FPV Drone CW Thread High Speed Racing Motor for 7inch Frames Compatible with 3-6S LiPo for Quadcopter Freestyle Long Range (4PCS)",
+          "cellCounts": [
+            "6S"
+          ],
+          "kv": 1300,
+          "frameSizeClass": "long_range_7",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.583Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

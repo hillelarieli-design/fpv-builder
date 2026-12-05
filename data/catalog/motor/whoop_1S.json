@@ -1,0 +1,51 @@
+{
+  "category": "motor",
+  "key": "whoop_1S",
+  "requirements": [
+    "Airframe: Whoop (65-75mm)",
+    "Battery: 1S",
+    "Motor KV: 15000–30000KV for 1S",
+    "Motor stator sizes: 0702, 0802, 0803, 1102, 1103",
+    "Sold as a set of 4"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "MEIVIFPV 4pcs 0702 Brushless Motor 30000KV Light",
+      "why": "Best rated of the parts that fit — 5★ from 9 ratings. Motor KV: 30000KV, inside 15000–30000KV for 1S · Stator: 0702, normal for a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B0G4HS9G34",
+        "providerId": "amazon",
+        "title": "MEIVIFPV 4pcs 0702 Brushless Motor 30000KV Light Weight 1S FPV Motor for 65mm FPV Racing Whoop Quadcopter Drones",
+        "imageUrl": "https://m.media-amazon.com/images/I/61Y1d3IGFcL._AC_UL320_.jpg",
+        "price": {
+          "amount": 48.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0G4HS9G34",
+        "rating": 5,
+        "ratingsCount": 9,
+        "seller": {
+          "name": "MEIVIFPV",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "MEIVIFPV 4pcs 0702 Brushless Motor 30000KV Light Weight 1S FPV Motor for 65mm FPV Racing Whoop Quadcopter Drones",
+          "cellCounts": [
+            "1S"
+          ],
+          "kv": 30000,
+          "frameSizeClass": "whoop",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.593Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

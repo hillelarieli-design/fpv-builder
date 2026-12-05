@@ -1,0 +1,47 @@
+{
+  "category": "props",
+  "key": "whoop",
+  "requirements": [
+    "Size: 1.6 inch / 40mm diameter",
+    "Blade Count: Tri-blade (3 blades)",
+    "Bore Size: 0.8mm or 1.0mm motor shaft compatibility",
+    "Airframe Fit: 65mm to 75mm micro whoop frame",
+    "Package: Full set (at least 2 CW and 2 CCW propellers)"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "Gemfan 35MM 3-Blade PC Props with 1mm",
+      "why": "Best rated of the parts that fit — 4.6★ from 24 ratings. Propeller size: 1.4\" — fits a Whoop (65-75mm) (max 1.6\")",
+      "listing": {
+        "id": "amazon-B094VH5R6P",
+        "providerId": "amazon",
+        "title": "Gemfan 35MM 3-Blade PC Props with 1mm Compatible 08028 Brushless Motor for Tiny Whoop Quadcopter 16pcs 8CW 8CCW",
+        "imageUrl": "https://m.media-amazon.com/images/I/51vcNUUBbUS._AC_UL320_.jpg",
+        "price": {
+          "amount": 9.98,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B094VH5R6P",
+        "rating": 4.6,
+        "ratingsCount": 24,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Gemfan 35MM 3-Blade PC Props with 1mm Compatible 08028 Brushless Motor for Tiny Whoop Quadcopter 16pcs 8CW 8CCW",
+          "frameSizeClass": "whoop",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.593Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-10-01T08:27:16.407Z",
+  "model": "gemini-3.8-flash",
+  "source": "cache"
+}

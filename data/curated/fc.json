@@ -1,0 +1,5 @@
+[
+  { "id": "fc-speedybee-f405-20x20", "title": "SpeedyBee F405 V4 Standalone Flight Controller (20x20)", "brand": "SpeedyBee", "priceUsd": 29.99, "specs": { "mountingPattern": "20x20" }, "rating": 4.8, "orderCount": 1500, "sellerName": "SpeedyBee Official Store", "sellerVerified": true, "inStock": true },
+  { "id": "fc-iflight-f722-30x30", "title": "iFlight SucceX-E F722 Flight Controller (30.5x30.5)", "brand": "iFlight", "priceUsd": 34.99, "specs": { "mountingPattern": "30.5x30.5" }, "rating": 4.7, "orderCount": 780, "sellerName": "iFlight RC Store", "sellerVerified": true, "inStock": true },
+  { "id": "fc-hglrc-f722-25x25", "title": "HGLRC F722 Flight Controller (25.5x25.5)", "brand": "HGLRC", "priceUsd": 27.99, "specs": { "mountingPattern": "25.5x25.5" }, "rating": 4.5, "orderCount": 410, "sellerName": "HGLRC Official Store", "sellerVerified": true, "inStock": true }
+]

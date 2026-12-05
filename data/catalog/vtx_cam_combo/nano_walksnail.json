@@ -1,0 +1,109 @@
+{
+  "category": "vtx_cam_combo",
+  "key": "nano_walksnail",
+  "requirements": [
+    "System: Walksnail Avatar HD digital protocol",
+    "Camera Size: Nano 14x14mm to fit whoop canopy",
+    "Voltage Input: 2S compatible (direct 3.1V-13V or via 5V FC BEC)",
+    "Form Factor: Ultra-lightweight under 10g for 65-75mm whoop frame",
+    "Mounting: Whoop 25.5x25.5mm pattern or canopy mounting"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "CADDXFPV Walksnail Ascent Lite VTX Kit",
+      "why": "Best rated of the parts that fit — 5★ from 8 ratings. Video: WALKSNAIL digital · Bay: nano-class",
+      "listing": {
+        "id": "amazon-B0GX12TJSL",
+        "providerId": "amazon",
+        "title": "CADDXFPV Walksnail Ascent Lite VTX Kit – Digital FPV Air Unit",
+        "imageUrl": "https://m.media-amazon.com/images/I/51nxQ2szIKL._AC_UL320_.jpg",
+        "price": {
+          "amount": 55.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0GX12TJSL",
+        "rating": 5,
+        "ratingsCount": 8,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "CADDXFPV Walksnail Ascent Lite VTX Kit – Digital FPV Air Unit",
+          "goggleEcosystem": "walksnail",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.587Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "CADDXFPV Walksnail Moonlight Kit",
+      "why": "4.2★ from 55 ratings. Video: WALKSNAIL digital · Bay: nano-class",
+      "listing": {
+        "id": "amazon-B0F3CL81PF",
+        "providerId": "amazon",
+        "title": "CADDXFPV Walksnail Moonlight Kit, 4K/60fps Low-Light FPV Air Unit | 1/1.8-inch starlight sensor, dual antennas, EIS and Gyroflow support, plus up to 256GB U3 microSD recording",
+        "imageUrl": "https://m.media-amazon.com/images/I/61OSnnwAukL._AC_UL320_.jpg",
+        "price": {
+          "amount": 179.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0F3CL81PF",
+        "rating": 4.2,
+        "ratingsCount": 55,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "CADDXFPV Walksnail Moonlight Kit, 4K/60fps Low-Light FPV Air Unit | 1/1.8-inch starlight sensor, dual antennas, EIS and Gyroflow support, plus up to 256GB U3 microSD recording",
+          "goggleEcosystem": "walksnail",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.578Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "CADDXFPV Walksnail Avatar GT2 VTX Kit",
+      "why": "3.9★ from 6 ratings. Video: WALKSNAIL digital · Bay: nano-class",
+      "listing": {
+        "id": "amazon-B0GWLVS2NS",
+        "providerId": "amazon",
+        "title": "CADDXFPV Walksnail Avatar GT2 VTX Kit – 20km Long-Range FPV Air Unit | 2W Smart Power, Auto Frequency Selection, 1080P Video, 160° FOV, 22ms Latency, Type-C Support for FPV Drones & RC Cars",
+        "imageUrl": "https://m.media-amazon.com/images/I/61woSqAGp-L._AC_UL320_.jpg",
+        "price": {
+          "amount": 199.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0GWLVS2NS",
+        "rating": 3.9,
+        "ratingsCount": 6,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "CADDXFPV Walksnail Avatar GT2 VTX Kit – 20km Long-Range FPV Air Unit | 2W Smart Power, Auto Frequency Selection, 1080P Video, 160° FOV, 22ms Latency, Type-C Support for FPV Drones & RC Cars",
+          "goggleEcosystem": "walksnail",
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.574Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-10-01T08:34:50.930Z",
+  "model": "gemini-3.6-flash",
+  "source": "cache"
+}

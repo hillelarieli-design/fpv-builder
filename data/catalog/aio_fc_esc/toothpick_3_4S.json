@@ -1,0 +1,79 @@
+{
+  "category": "aio_fc_esc",
+  "key": "toothpick_3_4S",
+  "requirements": [
+    "Airframe: 3\" Toothpick",
+    "Battery: 4S",
+    "Stack mounting: 16x16 or 20x20 or 25.5x25.5mm",
+    "ESC current: at least 20A continuous",
+    "Must support 4S"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "GEPRC TAKER F722 45A 32Bit AIO",
+      "why": "Best rated of the parts that fit — 5★ from 2 ratings. ESC: 45A, sized for a 3\" Toothpick",
+      "listing": {
+        "id": "amazon-B0FHGNT5CR",
+        "providerId": "amazon",
+        "title": "GEPRC TAKER F722 45A 32Bit AIO",
+        "imageUrl": "https://m.media-amazon.com/images/I/71TXtpPnsSL._AC_UL320_.jpg",
+        "price": {
+          "amount": 109.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0FHGNT5CR",
+        "rating": 5,
+        "ratingsCount": 2,
+        "seller": {
+          "name": "GEPRC",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "GEPRC TAKER F722 45A 32Bit AIO",
+          "currentRatingA": 45,
+          "hasFC": true,
+          "hasESC": true
+        },
+        "fetchedAt": "2026-09-26T14:13:38.590Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "F405 Mini Stack",
+      "why": "4.2★ from 36 ratings. Mounting: 20x20, fits a 3\" Toothpick · ESC: 35A, sized for a 3\" Toothpick",
+      "listing": {
+        "id": "amazon-B0D1Y813WK",
+        "providerId": "amazon",
+        "title": "F405 Mini Stack, 20x20, 35A ESC, Bluetooth, APP Control | Built-in Bluetooth, 4-in-1 BLHeli_S ESC, Compatible with DJI Air Unit, FPV Drone Builds",
+        "imageUrl": "https://m.media-amazon.com/images/I/71kG7rPHeML._AC_UL320_.jpg",
+        "price": {
+          "amount": 119.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0D1Y813WK",
+        "rating": 4.2,
+        "ratingsCount": 36,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "F405 Mini Stack, 20x20, 35A ESC, Bluetooth, APP Control | Built-in Bluetooth, 4-in-1 BLHeli_S ESC, Compatible with DJI Air Unit, FPV Drone Builds",
+          "mountingPattern": "20x20",
+          "currentRatingA": 35,
+          "hasFC": true,
+          "hasESC": true
+        },
+        "fetchedAt": "2026-09-26T14:13:38.569Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

@@ -1,0 +1,47 @@
+{
+  "category": "battery",
+  "key": "whoop_2S",
+  "requirements": [
+    "Airframe: Whoop (65-75mm)",
+    "Battery: 2S",
+    "Pack: 2S, sized for a Whoop (65-75mm)"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "TATTU 650mAh 2S 7.4V 75C LiPo Battery",
+      "why": "Best rated of the parts that fit — 4.7★ from 137 ratings. Pack: 2S, matching the build · Capacity: 650mAh, carryable by a Whoop (65-75mm)",
+      "listing": {
+        "id": "amazon-B0727XZFDW",
+        "providerId": "amazon",
+        "title": "TATTU 650mAh 2S 7.4V 75C LiPo Battery Pack with XT30 Plug for 120 Size FPV Torrent 110",
+        "imageUrl": "https://m.media-amazon.com/images/I/61Fzr1o3wjL._AC_UL320_.jpg",
+        "price": {
+          "amount": 14.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0727XZFDW",
+        "rating": 4.7,
+        "ratingsCount": 137,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "TATTU 650mAh 2S 7.4V 75C LiPo Battery Pack with XT30 Plug for 120 Size FPV Torrent 110",
+          "cellCounts": [
+            "2S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.583Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}

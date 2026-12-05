@@ -1,0 +1,179 @@
+{
+  "category": "battery",
+  "key": "cinewhoop_4S",
+  "requirements": [
+    "Airframe: Cinewhoop (ducted)",
+    "Battery: 4S",
+    "Pack: 4S, sized for a Cinewhoop (ducted)"
+  ],
+  "entries": [
+    {
+      "rank": 1,
+      "model": "CNHL Black Series 1500mAh 4S Lipo Battery",
+      "why": "Best rated of the parts that fit — 4.8★ from 19 ratings. Pack: 4S, matching the build · Capacity: 1500mAh, carryable by a Cinewhoop (ducted)",
+      "listing": {
+        "id": "amazon-B0DN67PXJ6",
+        "providerId": "amazon",
+        "title": "CNHL Black Series 1500mAh 4S Lipo Battery 14.8V 130C XT60 Plug (2 Packs) | Provides extended flight time with strong punch for 5-6 inch freestyle, racing FPV quads, and cine rigs.",
+        "imageUrl": "https://m.media-amazon.com/images/I/61P8qTw8xdL._AC_UL320_.jpg",
+        "price": {
+          "amount": 44.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0DN67PXJ6",
+        "rating": 4.8,
+        "ratingsCount": 19,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "CNHL Black Series 1500mAh 4S Lipo Battery 14.8V 130C XT60 Plug (2 Packs) | Provides extended flight time with strong punch for 5-6 inch freestyle, racing FPV quads, and cine rigs.",
+          "cellCounts": [
+            "4S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.580Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 2,
+      "model": "OVONIC 4s Lipo Battery 100C 1300mAh 14.8V",
+      "why": "4.5★ from 504 ratings. Pack: 4S, matching the build · Capacity: 1300mAh, carryable by a Cinewhoop (ducted)",
+      "listing": {
+        "id": "amazon-B0784BB8F5",
+        "providerId": "amazon",
+        "title": "OVONIC 4s Lipo Battery 100C 1300mAh 14.8V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter",
+        "imageUrl": "https://m.media-amazon.com/images/I/61PQkJlxqsL._AC_UL320_.jpg",
+        "price": {
+          "amount": 18.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0784BB8F5",
+        "rating": 4.5,
+        "ratingsCount": 504,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "OVONIC 4s Lipo Battery 100C 1300mAh 14.8V Lipo Battery with XT60 Connector for RC FPV Racing Drone Quadcopter",
+          "cellCounts": [
+            "4S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.582Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 3,
+      "model": "Zeee 4S Lipo Battery 1500mAh 14.8V 120C",
+      "why": "4.5★ from 488 ratings. Pack: 4S, matching the build · Capacity: 1500mAh, carryable by a Cinewhoop (ducted)",
+      "listing": {
+        "id": "amazon-B07Y68JX7H",
+        "providerId": "amazon",
+        "title": "Zeee 4S Lipo Battery 1500mAh 14.8V 120C Graphene Battery with XT60 Plug for FPV Drone Quadcopter Helicopter Airplane RC Boat RC Car RC Models(2 Pack)",
+        "imageUrl": "https://m.media-amazon.com/images/I/51LSkDNDuNL._AC_UL320_.jpg",
+        "price": {
+          "amount": 38.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B07Y68JX7H",
+        "rating": 4.5,
+        "ratingsCount": 488,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "Zeee 4S Lipo Battery 1500mAh 14.8V 120C Graphene Battery with XT60 Plug for FPV Drone Quadcopter Helicopter Airplane RC Boat RC Car RC Models(2 Pack)",
+          "cellCounts": [
+            "4S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.581Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 4,
+      "model": "OVONIC 130C 4S 850mah Lipo Battery 14.8V",
+      "why": "4.6★ from 23 ratings. Pack: 4S, matching the build · Capacity: 850mAh, carryable by a Cinewhoop (ducted)",
+      "listing": {
+        "id": "amazon-B0C3L5HXXS",
+        "providerId": "amazon",
+        "title": "OVONIC 130C 4S 850mah Lipo Battery 14.8V Pack with XT60 Plug for FPV Racing",
+        "imageUrl": "https://m.media-amazon.com/images/I/710BAbuiO1L._AC_UL320_.jpg",
+        "price": {
+          "amount": 62.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B0C3L5HXXS",
+        "rating": 4.6,
+        "ratingsCount": 23,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "OVONIC 130C 4S 850mah Lipo Battery 14.8V Pack with XT60 Plug for FPV Racing",
+          "cellCounts": [
+            "4S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.582Z"
+      },
+      "photoCheck": null
+    },
+    {
+      "rank": 5,
+      "model": "TATTU R-Line 550mAh 4S Lipo Battery Pack",
+      "why": "4.5★ from 44 ratings. Pack: 4S, matching the build · Capacity: 550mAh, carryable by a Cinewhoop (ducted)",
+      "listing": {
+        "id": "amazon-B097BTHJWM",
+        "providerId": "amazon",
+        "title": "TATTU R-Line 550mAh 4S Lipo Battery Pack 14.8V 95C with XT30 Plug for FPV Racing Quadcopter from Size 100 to 180",
+        "imageUrl": "https://m.media-amazon.com/images/I/61dpx2jbASL._AC_UL320_.jpg",
+        "price": {
+          "amount": 21.99,
+          "currency": "USD"
+        },
+        "purchaseUrl": "https://www.amazon.com/dp/B097BTHJWM",
+        "rating": 4.5,
+        "ratingsCount": 44,
+        "seller": {
+          "name": "Amazon",
+          "verified": false
+        },
+        "inStock": true,
+        "matchedSpec": {
+          "raw": "TATTU R-Line 550mAh 4S Lipo Battery Pack 14.8V 95C with XT30 Plug for FPV Racing Quadcopter from Size 100 to 180",
+          "cellCounts": [
+            "4S"
+          ],
+          "hasFC": false,
+          "hasESC": false
+        },
+        "fetchedAt": "2026-09-26T14:13:38.582Z"
+      },
+      "photoCheck": null
+    }
+  ],
+  "generatedAt": "2026-09-26T14:13:38.598Z",
+  "model": "app compatibility rules",
+  "source": "cache"
+}
