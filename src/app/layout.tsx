@@ -1,3 +1,4 @@
+import { SiteFooter } from "@/components/ui/SiteFooter";
 import type { Metadata } from "next";
 import { Big_Shoulders, IBM_Plex_Mono, Public_Sans } from "next/font/google";
 import "./globals.css";
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col bg-paper text-ink">
         <QueryProvider>{children}</QueryProvider>
+        <SiteFooter />
       </body>
     </html>
   );
